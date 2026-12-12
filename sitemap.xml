@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Páginas que Google debe indexar. Al añadir un destino, añade aquí su carpeta (ver docs/seo.md). -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://adanpg5.github.io/weareooo-web/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/canarias/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/baleares/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/andalucia/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/valenciana/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/galicia/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/norte/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/aragon/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/cataluna/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/castilla-y-leon/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/madrid/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/extremadura/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/murcia/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/guias/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/guias/que-isla-de-canarias-elegir/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/guias/moverse-entre-islas-canarias/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/guias/subir-al-teide/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/guias/senderismo-en-tenerife/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/guias/acampar-en-tenerife/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/guias/canarias-en-invierno/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/guias/canarias-o-baleares/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/guias/que-isla-de-baleares-elegir/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/guias/moverse-entre-islas-baleares/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/guias/andalucia-en-una-semana/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/guias/entradas-alhambra/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/guias/camino-de-santiago-primera-vez/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/guias/ruta-por-el-norte-de-espana/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/guias/escapadas-desde-madrid/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/donde-ir/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://adanpg5.github.io/weareooo-web/antes-de-ir/</loc><lastmod>2026-12-11</lastmod></url>
+</urlset>

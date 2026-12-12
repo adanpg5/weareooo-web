@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adanpg5.github.io/weareooo-web/sitemap.xml

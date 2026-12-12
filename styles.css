@@ -1,0 +1,1025 @@
+/* Fuentes servidas desde la propia web (antes Google Fonts): una petición menos a otro servidor antes de pintar.
+   Licencia SIL Open Font License; ver fonts/LEEME.txt. Solo el subconjunto latino, que cubre el español. */
+@font-face { font-family: "Shrikhand"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/shrikhand.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Big Shoulders Display"; font-style: normal; font-weight: 700 900; font-display: swap; src: url("fonts/big-shoulders-display.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Familjen Grotesk"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("fonts/familjen-grotesk.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Gochi Hand"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/gochi-hand.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Unbounded"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/unbounded-marca.woff2") format("woff2"); unicode-range: U+43, U+45-46, U+49, U+54-55; }
+
+:root {
+  --ink: #140c1c;
+  --paper: #fff6e3;
+  --yellow: #ffc400;
+  --red: #ff4a1c;
+  --pink: #ff5fa2;
+  --cobalt: #1438c8;
+  --night: #2a0a4a;
+  --display: "Shrikhand", Georgia, serif;
+  --cond: "Big Shoulders Display", "Arial Narrow", Impact, sans-serif;
+  --body: "Familjen Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --hand: "Gochi Hand", "Comic Sans MS", cursive;
+  --u: min(1vw, 1.6svh);
+  --header: 96px;
+  --teeth: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='22'%3E%3Cpath d='M0 22 22 0l22 22z'/%3E%3C/svg%3E");
+  --pinta: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='24'%3E%3Cpath d='M0 0h24L12 24zM24 24h24L36 0z'/%3E%3Ccircle cx='60' cy='12' r='9'/%3E%3Cpath d='M72 0h12v12H72zM84 12h12v12H84zM96 0h12v12H96zM108 12h12v12h-12z'/%3E%3C/svg%3E");
+}
+
+[data-isle="tenerife"] { --bg: #2a0a4a; --fg: #ffe9c7; --ac: #ff5a1f; --on-ac: #1c0632; }
+[data-isle="gran-canaria"] { --bg: #ffc400; --fg: #0b2a8a; --ac: #c8170f; --on-ac: #fff6e3; }
+[data-isle="lanzarote"] { --bg: #0d0b0b; --fg: #fff6e3; --ac: #dd2410; --on-ac: #fff6e3; }
+[data-isle="fuerteventura"] { --bg: #f7b868; --fg: #3a1a06; --ac: #00706e; --on-ac: #fff6e3; }
+[data-isle="la-palma"] { --bg: #0a1450; --fg: #f4f1ff; --ac: #ffd94a; --on-ac: #0a1450; }
+[data-isle="la-gomera"] { --bg: #06703f; --fg: #f3ffd6; --ac: #ffa6df; --on-ac: #052e1b; }
+[data-isle="el-hierro"] { --bg: #00b8aa; --fg: #04241f; --ac: #d4240f; --on-ac: #fff6e3; }
+[data-isle="la-graciosa"] { --bg: #d9f7f1; --fg: #06406e; --ac: #d4145f; --on-ac: #fff6e3; }
+[data-isle="mallorca"] { --bg: #7a2a10; --fg: #ffe9c7; --ac: #ffc400; --on-ac: #3a1206; }
+[data-isle="menorca"] { --bg: #0a8179; --fg: #f2fff6; --ac: #ffd23f; --on-ac: #06302c; }
+[data-isle="ibiza"] { --bg: #ff6a2b; --fg: #2a0a4a; --ac: #2a0a4a; --on-ac: #ffe0b8; }
+[data-isle="formentera"] { --bg: #c6f1ff; --fg: #04384f; --ac: #c62800; --on-ac: #fff6e3; }
+[data-isle="sevilla"] { --bg: #c8170f; --fg: #fff3d6; --ac: #ffc400; --on-ac: #4a0a05; }
+[data-isle="cordoba"] { --bg: #1f4fd1; --fg: #fff6e3; --ac: #ff8fc0; --on-ac: #14083a; }
+[data-isle="granada"] { --bg: #5a1e2e; --fg: #ffe9d6; --ac: #a8e4ff; --on-ac: #2a0a14; }
+[data-isle="malaga"] { --bg: #ff7a3d; --fg: #1d1033; --ac: #1d1033; --on-ac: #ffe7c7; }
+[data-isle="cadiz"] { --bg: #f6e7c1; --fg: #0a3a5c; --ac: #d4300f; --on-ac: #fff6e3; }
+[data-isle="almeria"] { --bg: #b2501e; --fg: #fff1dc; --ac: #3fe0e8; --on-ac: #06262a; }
+[data-isle="huelva"] { --bg: #2f6b3f; --fg: #f6ffe8; --ac: #ffa24a; --on-ac: #20120a; }
+[data-isle="jaen"] { --bg: #59661a; --fg: #fbffe6; --ac: #ffd23f; --on-ac: #232806; }
+[data-isle="valencia"] { --bg: #ff8a00; --fg: #14204a; --ac: #14204a; --on-ac: #ffe9c7; }
+[data-isle="alicante"] { --bg: #00a7c4; --fg: #02303a; --ac: #ffe14d; --on-ac: #02303a; }
+[data-isle="castellon"] { --bg: #24305e; --fg: #fff1dc; --ac: #ff6a3d; --on-ac: #140c1c; }
+[data-isle="coruna"] { --bg: #0b5f8a; --fg: #eef8ff; --ac: #ffd23f; --on-ac: #06283a; }
+[data-isle="lugo"] { --bg: #2e6b3a; --fg: #f2ffe9; --ac: #ffb3c7; --on-ac: #16301b; }
+[data-isle="ourense"] { --bg: #7a3b1d; --fg: #fff0e0; --ac: #7fe0d0; --on-ac: #1f0f06; }
+[data-isle="pontevedra"] { --bg: #00a3a6; --fg: #022e30; --ac: #ffffff; --on-ac: #00494b; }
+[data-isle="asturias"] { --bg: #1d6b3a; --fg: #f1ffe6; --ac: #ffc400; --on-ac: #10301c; }
+[data-isle="cantabria"] { --bg: #2a3f7a; --fg: #f3f1ff; --ac: #ff9a6a; --on-ac: #1a1030; }
+[data-isle="bizkaia"] { --bg: #b8122b; --fg: #fff2e6; --ac: #e6e6e6; --on-ac: #4a0610; }
+[data-isle="gipuzkoa"] { --bg: #0d4fa3; --fg: #f0f6ff; --ac: #ffde59; --on-ac: #0a2244; }
+[data-isle="araba"] { --bg: #6b1f3a; --fg: #ffeef3; --ac: #b8e06b; --on-ac: #2a0b17; }
+[data-isle="navarra"] { --bg: #d8a35a; --fg: #2a1406; --ac: #9c1d1d; --on-ac: #fff3e0; }
+[data-isle="rioja"] { --bg: #5c1030; --fg: #ffeaf0; --ac: #9ee06b; --on-ac: #260512; }
+[data-isle="zaragoza"] { --bg: #c8a03a; --fg: #2a1a04; --ac: #1f3fa8; --on-ac: #fff6e3; }
+[data-isle="huesca"] { --bg: #2d5f8a; --fg: #effaff; --ac: #ffcf3f; --on-ac: #0e2333; }
+[data-isle="teruel"] { --bg: #b74c2c; --fg: #fff1e3; --ac: #6ddccf; --on-ac: #082a26; }
+[data-isle="barcelona"] { --bg: #ff5a36; --fg: #1a0f2e; --ac: #1a0f2e; --on-ac: #ffe6d6; }
+[data-isle="girona"] { --bg: #00706e; --fg: #eafff9; --ac: #ffb84a; --on-ac: #052b2a; }
+[data-isle="tarragona"] { --bg: #e8c27a; --fg: #3a1a06; --ac: #b0281a; --on-ac: #fff3e0; }
+[data-isle="lleida"] { --bg: #3a7699; --fg: #f0faff; --ac: #ffe27a; --on-ac: #0e2a3a; }
+[data-isle="madrid"] { --bg: #b5121b; --fg: #fff1e6; --ac: #ffd23f; --on-ac: #3a0508; }
+[data-isle="leon"] { --bg: #3a2a7a; --fg: #f3efff; --ac: #ff8fb0; --on-ac: #160c30; }
+[data-isle="burgos"] { --bg: #d9d2c3; --fg: #2a1a0e; --ac: #a3261b; --on-ac: #fff6e3; }
+[data-isle="salamanca"] { --bg: #e0a33a; --fg: #2a1404; --ac: #7a1f5c; --on-ac: #fff1e6; }
+[data-isle="segovia"] { --bg: #7a5a3a; --fg: #fff4e6; --ac: #a8d8ff; --on-ac: #1e140a; }
+[data-isle="avila"] { --bg: #5a5f6b; --fg: #f4f6fa; --ac: #ffc23f; --on-ac: #1e2026; }
+[data-isle="valladolid"] { --bg: #7a1f5c; --fg: #ffeefa; --ac: #ffd27a; --on-ac: #2e0a22; }
+[data-isle="zamora"] { --bg: #a65a2a; --fg: #fff1e3; --ac: #7ed7f0; --on-ac: #06262e; }
+[data-isle="palencia"] { --bg: #3f6b4a; --fg: #f2ffe9; --ac: #ffa64a; --on-ac: #1a2e1f; }
+[data-isle="soria"] { --bg: #1f4d3a; --fg: #effff5; --ac: #ffd23f; --on-ac: #0e2419; }
+[data-isle="toledo"] { --bg: #8a3a12; --fg: #fff0dc; --ac: #ffd23f; --on-ac: #2e1305; }
+[data-isle="cuenca"] { --bg: #3a5ad1; --fg: #f2f4ff; --ac: #ffb0c8; --on-ac: #12183e; }
+[data-isle="guadalajara"] { --bg: #7a5ab8; --fg: #f7f2ff; --ac: #ffe066; --on-ac: #2a1a46; }
+[data-isle="ciudadreal"] { --bg: #f2d24a; --fg: #2a1a04; --ac: #2a3fa8; --on-ac: #fff6e3; }
+[data-isle="albacete"] { --bg: #2a7a6b; --fg: #eafff8; --ac: #ff8a5a; --on-ac: #0c2a24; }
+[data-isle="caceres"] { --bg: #8c6839; --fg: #fff4e3; --ac: #ffb7d5; --on-ac: #2a1a0a; }
+[data-isle="badajoz"] { --bg: #a65a26; --fg: #fff1e3; --ac: #2a5a1f; --on-ac: #f2ffe9; }
+[data-isle="murcia"] { --bg: #c2410c; --fg: #fff3e6; --ac: #5fdae6; --on-ac: #062a2e; }
+/* Alicante, Albacete y Badajoz: el color de acento no se lee sobre el fondo, así que las cifras van en el color del texto */
+[data-isle="alicante"] .p-num span, [data-isle="alicante"] .facts b,
+[data-isle="albacete"] .p-num span, [data-isle="albacete"] .facts b,
+[data-isle="badajoz"] .p-num span, [data-isle="badajoz"] .facts b { color: var(--fg); }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; overflow-x: clip; background: var(--ink); color: var(--ink); font: 500 18px/1.45 var(--body); -webkit-font-smoothing: antialiased; }
+body.menu-open { overflow: hidden; }
+body::after { content: ""; position: fixed; z-index: 90; inset: 0; pointer-events: none; opacity: .09; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.4 -.4'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E"); }
+a { color: inherit; }
+img { display: block; max-width: 100%; }
+h1, h2, h3, p, ul, ol, dl, dd, figure, fieldset { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+fieldset { border: 0; min-width: 0; }
+button, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.defs { position: absolute; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: fixed; z-index: 100; top: 8px; left: 8px; padding: 10px 16px; background: var(--paper); transform: translateY(-200%); }
+.skip:focus { transform: none; }
+
+/* Botones */
+.stamp-btn, .go { display: inline-flex; align-items: center; gap: 12px; padding: 14px 20px; border: 3px solid var(--ink); background: var(--paper); color: var(--ink); font: 800 22px/1 var(--cond); letter-spacing: .02em; text-transform: uppercase; text-decoration: none; box-shadow: 5px 5px 0 var(--ink); transition: transform .15s, box-shadow .15s; }
+.stamp-btn:hover, .go:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--ink); }
+.stamp-btn:active, .go:active { transform: translate(5px, 5px); box-shadow: 0 0 0 var(--ink); }
+.stamp-btn svg, .go svg { width: 22px; height: 22px; flex: none; }
+.stamp-ink { background: var(--ink); color: var(--yellow); box-shadow: 5px 5px 0 var(--red); }
+.stamp-ink:hover { box-shadow: 7px 7px 0 var(--red); }
+
+/* Cabecera */
+.site-header { position: fixed; z-index: 50; inset: 12px 16px auto; display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; pointer-events: none; }
+.site-header > * { pointer-events: auto; }
+.wordmark { display: flex; align-items: center; padding: 8px; background: var(--ink); text-decoration: none; }
+.logo { display: block; width: auto; height: 56px; overflow: visible; }
+.logo text { fill: var(--yellow); font: 800 72px var(--cond); }
+.logo circle { fill: none; stroke-width: 7; }
+.logo-pins { fill: none; stroke: #a99bb5; stroke-width: 3; stroke-linecap: round; }
+.main-nav { display: flex; align-items: center; background: var(--ink); color: var(--paper); font: 800 20px/1 var(--cond); letter-spacing: .03em; text-transform: uppercase; }
+.main-nav a { padding: 15px 16px; text-decoration: none; white-space: nowrap; transition: color .15s; }
+.main-nav a:hover { color: var(--yellow); }
+.main-nav .nav-cta { background: var(--pink); color: var(--ink); }
+.main-nav .nav-cta:hover { background: var(--yellow); color: var(--ink); }
+.main-nav .nav-book { background: var(--cobalt); color: var(--paper); }
+.main-nav .nav-book:hover { background: var(--yellow); color: var(--ink); }
+.menu-toggle { display: none; }
+
+/* Portada */
+/* Portada: la marca en el cielo de un atardecer, sobre un sol a franjas que se pone en el mar */
+.portada { --mar: 26%; --sol: min(86vw, 64vh); position: relative; height: 100vh; height: 100svh; min-height: 560px; overflow: hidden; background: var(--yellow); isolation: isolate; }
+.sol { position: absolute; z-index: -1; left: 50%; bottom: calc(var(--mar) - var(--sol) / 4); width: var(--sol); height: var(--sol); transform: translateX(-50%); }
+.portada-mar { position: absolute; z-index: -1; inset: auto 0 0; height: var(--mar); background: var(--cobalt); }
+.marca { position: absolute; left: 50%; top: calc(var(--header) / 2 + (100% - var(--mar)) / 2); width: min(78vw, 600px, (74vh - 120px) * 1.66); height: auto; overflow: visible; color: var(--ink); transform: translate(-50%, -50%); }
+.marca text { font: 700 32px "Unbounded", "Arial Black", sans-serif; }
+.portada-baja { position: absolute; bottom: 24px; left: 50%; display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; background: var(--ink); color: var(--paper); font: 800 20px/1 var(--cond); letter-spacing: .04em; text-decoration: none; text-transform: uppercase; white-space: nowrap; transform: translateX(-50%); }
+.portada-baja svg { width: 20px; height: 20px; transform: rotate(90deg); }
+.portada-baja:hover { background: var(--red); }
+
+/* Cosas de viaje alrededor de la marca: postales, avión, mochila y gaviotas, con el mismo trazo negro y sombra dura del resto */
+.portada-cosas { position: absolute; z-index: 0; inset: 0; pointer-events: none; }
+.portada-cosas svg { position: absolute; overflow: visible; }
+.pt-mano { font: 400 17px var(--hand); fill: var(--ink); }
+.pt-estela { fill: none; stroke: var(--ink); stroke-width: 3; stroke-dasharray: 9 8; stroke-linecap: round; }
+.pt-avion { top: calc(var(--header) + 4vh); left: 3vw; width: clamp(200px, 26vw, 380px); animation: vuelo 6s ease-in-out infinite alternate; }
+.pt-postal { width: clamp(150px, 15vw, 240px); filter: drop-shadow(6px 6px 0 var(--ink)); animation: deal .7s cubic-bezier(.2, .9, .3, 1.2) both; }
+.pt-postal-a { left: 7vw; top: 52%; transform: rotate(-7deg); animation-delay: .25s; }
+.pt-postal-b { right: 6vw; top: calc(var(--header) + 9vh); transform: rotate(8deg); animation-delay: .4s; }
+.pt-mochila { right: 11vw; bottom: calc(var(--mar) - clamp(40px, 5vw, 70px)); width: clamp(90px, 9vw, 140px); filter: drop-shadow(6px 6px 0 var(--ink)); transform-origin: 50% 90%; animation: flota 3.4s ease-in-out infinite alternate; }
+.pt-gaviotas { right: 27vw; top: 40%; width: clamp(56px, 5vw, 80px); }
+@keyframes vuelo { to { transform: translate(14px, -10px) rotate(-2deg); } }
+@keyframes flota { from { transform: rotate(-9deg); } to { transform: translateY(-8px) rotate(-3deg); } }
+.pt-postal-a { animation-name: deal-a; } .pt-postal-b { animation-name: deal-b; }
+@keyframes deal-a { from { transform: translateY(30px) rotate(-12deg); opacity: 0; } to { transform: rotate(-7deg); } }
+@keyframes deal-b { from { transform: translateY(30px) rotate(14deg); opacity: 0; } to { transform: rotate(8deg); } }
+@media (max-width: 640px), (orientation: portrait) {
+  .pt-avion { top: calc(var(--header) - 6px); left: -10px; width: min(58vw, 320px); }
+  .pt-postal { width: clamp(108px, 33vw, 200px); filter: drop-shadow(4px 4px 0 var(--ink)); }
+  .pt-postal-b { right: 4vw; top: calc(var(--header) + 46px); }
+  .pt-postal-a { left: 4vw; top: auto; bottom: calc(var(--mar) - 44px); }
+  .pt-mochila { right: 7vw; bottom: calc(var(--mar) - 50px); width: clamp(80px, 13vw, 120px); filter: drop-shadow(4px 4px 0 var(--ink)); }
+  .pt-gaviotas { right: auto; left: 8vw; top: calc(var(--header) + 62px); width: 50px; }
+}
+@media (max-width: 359px), (max-height: 600px) and (orientation: portrait) {
+  .pt-gaviotas { display: none; }
+  .pt-postal-b { top: calc(var(--header) + 30px); }
+}
+
+.hero { position: relative; display: flex; flex-direction: column; height: 100svh; min-height: 790px; overflow: hidden; background: var(--yellow); isolation: isolate; }
+.hero-rays { position: absolute; z-index: -1; top: 60%; left: 50%; width: 260vmax; height: 260vmax; margin: -130vmax 0 0 -130vmax; background: repeating-conic-gradient(var(--red) 0 7.5deg, transparent 7.5deg 15deg); animation: spin 140s linear infinite; }
+.hero-copy { display: grid; justify-items: center; padding: calc(var(--header) + 4px) 24px 0; text-align: center; }
+.banner { display: inline-block; padding: 7px 26px 8px; background: var(--ink); color: var(--paper); font: 800 19px/1 var(--cond); letter-spacing: .08em; text-transform: uppercase; clip-path: polygon(0 0, 100% 0, calc(100% - 13px) 50%, 100% 100%, 0 100%, 13px 50%); }
+.hero h1 { display: grid; justify-items: center; margin-top: 6px; color: var(--paper); font-weight: 400; }
+.h-a { font: 400 min(14.6vw, 21svh)/1 var(--display); text-shadow: 3px 3px 0 var(--ink), 6px 6px 0 var(--ink), 9px 9px 0 var(--cobalt); }
+.h-b { margin-top: -.06em; padding: 0 .18em .04em; background: var(--ink); color: var(--yellow); font: 900 min(5.7vw, 8.4svh)/1 var(--cond); letter-spacing: .005em; text-transform: uppercase; transform: rotate(-1.4deg); }
+.hero-sub { position: relative; z-index: 4; display: flex; align-items: center; justify-content: center; gap: 28px; max-width: 880px; margin-top: 16px; text-align: left; }
+.hero-sub p { padding: 12px 16px; background: var(--paper); font-size: 18px; line-height: 1.3; box-shadow: 5px 5px 0 var(--ink); }
+.hero-sub .stamp-btn { flex: none; background: var(--pink); }
+.hero-sea { position: relative; flex: 1 1 0; min-height: 0; margin-top: 14px; background: var(--cobalt); }
+.waves { position: absolute; inset: -16px 0 auto; height: 72px; overflow: hidden; pointer-events: none; }
+.waves i { position: absolute; left: -60px; right: -60px; height: 32px; background: radial-gradient(circle at 30px 32px, var(--wave) 30px, transparent 31px) 0 0 / 60px 32px repeat-x; }
+.waves i:nth-child(1) { --wave: var(--cobalt); top: 0; animation: swell 7s ease-in-out infinite alternate; }
+.waves i:nth-child(2) { --wave: #2f58f0; top: 18px; animation: swell 5s ease-in-out infinite alternate-reverse; }
+.waves i:nth-child(3) { --wave: var(--cobalt); top: 36px; animation: swell 9s ease-in-out infinite alternate; }
+.map { position: absolute; z-index: 3; right: 2vw; bottom: 8px; display: block; width: min(96vw, max(145svh, 1120px)); overflow: visible; }
+.hit { fill: transparent; }
+.isle { outline: none; cursor: pointer; }
+.isle-in { animation: bob 6s ease-in-out infinite alternate; animation-delay: calc(var(--d) * -.9s); }
+.isle-shadow { fill: var(--ink); transform: translate(2px, 2.6px); }
+.isle-rim { fill: var(--paper); stroke: var(--paper); stroke-width: 2.6; stroke-linejoin: round; }
+.isle text { fill: var(--paper); font: 800 9.6px var(--cond); letter-spacing: .04em; text-transform: uppercase; paint-order: stroke; stroke: var(--ink); stroke-width: 2.4px; stroke-linejoin: round; transition: fill .15s; }
+.isle image { filter: saturate(1.5) contrast(1.05); }
+.isle:hover text, .isle:focus-visible text { fill: var(--yellow); }
+.isle:hover .isle-rim, .isle:focus-visible .isle-rim { fill: var(--yellow); stroke: var(--yellow); }
+/* Con teclado, la isla o comunidad enfocada se tiñe de amarillo para que se vea bien sobre el mapa */
+.isle:focus-visible .isle-rim { stroke-width: 7; }
+.isle:focus-visible image { opacity: .3; }
+.sea-note { position: absolute; left: 52%; top: 44px; color: var(--paper); font: 400 24px/1.05 var(--hand); transform: rotate(-4deg); opacity: .9; }
+
+/* Cinta */
+.ticker { position: relative; z-index: 2; overflow: hidden; padding: 12px 0; border-block: 6px solid var(--ink); background: var(--pink); }
+.ticker-in { display: flex; align-items: center; gap: 30px; width: max-content; font: 900 58px/1 var(--cond); text-transform: uppercase; transform: translateX(var(--tick, 0)); will-change: transform; }
+.ticker b { width: 110px; height: 22px; background: var(--ink); -webkit-mask: var(--pinta) 0 0 / auto 100% repeat-x; mask: var(--pinta) 0 0 / auto 100% repeat-x; }
+
+/* Manifiesto */
+.manifesto { position: relative; padding: 13vh 5vw 12vh; background: var(--paper); }
+.mani-big { max-width: 1420px; font: 900 clamp(58px, 10.8vw, 178px)/.95 var(--cond); letter-spacing: -.005em; text-transform: uppercase; }
+.mani-line { display: block; margin-top: .08em; }
+.mani-big em { display: inline; color: var(--red); font: 400 .78em/1.15 var(--display); letter-spacing: 0; text-transform: none; }
+.w { transition: opacity .25s; }
+.w:not(.on) { opacity: .16; }
+.pill { display: inline-block; width: 1.5em; height: .72em; margin: 0 .04em; overflow: hidden; border-radius: 1em; vertical-align: -.02em; }
+.pill-b { width: 1.1em; transform: rotate(5deg); }
+.pill img { width: 100%; height: 100%; object-fit: cover; }
+.feels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; margin-top: 9vh; }
+.feel { display: flex; align-items: flex-end; min-height: 250px; padding: 26px; font: 400 clamp(30px, 3vw, 44px)/1.08 var(--display); box-shadow: 9px 9px 0 var(--ink); }
+.feel-a { background: #06703f; color: #f3ffd6; transform: rotate(-1.5deg); }
+.feel-b { background: var(--yellow); color: var(--ink); transform: translateY(26px) rotate(1deg); }
+.feel-c { background: var(--cobalt); color: var(--paper); transform: rotate(-.6deg); }
+.mani-foot { display: flex; align-items: center; justify-content: space-between; gap: 40px; margin-top: 11vh; }
+.mani-foot p { max-width: 720px; font-size: clamp(21px, 2vw, 28px); line-height: 1.3; }
+.mani-foot .stamp-btn { flex: none; }
+
+/* Carteles */
+.islands { position: relative; background: var(--ink); }
+.stage { position: relative; z-index: var(--z); --p: 0; background: transparent; }
+.edge { position: absolute; z-index: 1; left: 0; right: 0; top: -21px; height: 22px; background: var(--bg); -webkit-mask: var(--teeth) 0 0 / 44px 22px repeat-x; mask: var(--teeth) 0 0 / 44px 22px repeat-x; }
+.poster { position: relative; display: block; overflow: hidden; min-height: 100svh; background: var(--bg); color: var(--fg); }
+.p-num { display: flex; flex-wrap: wrap; gap: 0 12px; font: 800 max(19px, calc(var(--u) * 1.6))/1.1 var(--cond); letter-spacing: .05em; text-transform: uppercase; }
+.p-num span { color: var(--ac); }
+.poster h3 { font-weight: 400; }
+.p-tag { font: 400 max(25px, calc(var(--u) * 2.6))/1.08 var(--display); }
+.facts { display: grid; gap: 10px; margin: calc(var(--u) * 1.3) 0 calc(var(--u) * 1.6); }
+.facts li { font-size: max(17px, calc(var(--u) * 1.3)); line-height: 1.28; }
+.facts b { display: block; color: var(--ac); font: 900 max(25px, calc(var(--u) * 2.2))/1.05 var(--cond); letter-spacing: .01em; text-transform: uppercase; }
+.go { background: var(--ac); color: var(--on-ac); border-color: var(--fg); box-shadow: 5px 5px 0 var(--fg); font-size: max(19px, calc(var(--u) * 1.5)); }
+.go:hover { box-shadow: 7px 7px 0 var(--fg); }
+.go:active { box-shadow: 0 0 0 var(--fg); }
+.p-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+.toy { padding: 13px 18px; border: 3px dashed var(--fg); background: transparent; color: var(--fg); font: 800 max(19px, calc(var(--u) * 1.5))/1 var(--cond); letter-spacing: .02em; text-transform: uppercase; transition: background .15s, color .15s; }
+.toy:hover, .toy[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.p-hint { position: absolute; z-index: 3; font: 400 max(20px, calc(var(--u) * 1.7))/1 var(--hand); }
+
+/* 1 Tenerife */
+.arch, .sun, .postal, .scope, .bent, .pano { background: var(--ac); }
+.p-tenerife .arch { position: absolute; right: 5vw; bottom: 0; width: 42%; height: 86%; overflow: hidden; border-radius: 50vw 50vw 0 0; box-shadow: 0 0 0 calc(var(--u) * .7) var(--bg), 0 0 0 calc(var(--u) * 1.1) var(--ac); }
+.p-tenerife .arch img { width: 100%; height: 112%; object-fit: cover; object-position: 17% 50%; transform: translateY(calc(var(--p) * -10%)); }
+.p-tenerife .p-head { position: absolute; z-index: 2; left: max(12vw, 150px); top: 14%; }
+.p-tenerife h3 { color: var(--ac); font: 400 calc(var(--u) * 15.2)/1 var(--display); text-shadow: .03em .03em 0 var(--paper); }
+.p-tenerife .p-body { position: absolute; z-index: 2; left: max(12vw, 150px); bottom: 6%; width: 34%; }
+.alti { position: absolute; left: 3.4vw; top: 12%; bottom: 7%; width: 6vw; min-width: 76px; border-left: 4px solid var(--fg); font: 800 max(16px, calc(var(--u) * 1.15))/1 var(--cond); letter-spacing: .05em; text-transform: uppercase; }
+.alti ol { position: absolute; inset: 0; }
+.alti li { position: absolute; left: 12px; bottom: calc(var(--at) * 100%); transform: translateY(50%); }
+.alti li::before { content: ""; position: absolute; left: -22px; top: 50%; width: 14px; height: 4px; background: var(--fg); }
+.alti-mark { position: absolute; left: -4px; bottom: calc(var(--p) * 100%); padding: 5px 9px; background: var(--ac); color: var(--on-ac); font-size: max(20px, calc(var(--u) * 1.6)); white-space: nowrap; transform: translateY(50%); }
+
+/* 2 Gran Canaria */
+.p-gran-canaria .wheel-wrap { position: absolute; left: 58%; top: 52%; width: calc(var(--u) * 52); aspect-ratio: 1; transform: translate(-50%, -50%); }
+.wheel { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(calc(var(--p) * 300deg)); }
+.w-a { fill: var(--ac); }
+.w-b { fill: var(--fg); }
+.w-c { fill: var(--paper); }
+.sun { position: absolute; inset: 25%; overflow: hidden; border-radius: 50%; }
+.sun img { width: 100%; height: 100%; object-fit: cover; object-position: 70% 100%; }
+.p-gran-canaria .p-head { position: absolute; inset: 0; pointer-events: none; }
+.p-gran-canaria .p-num { position: absolute; left: 4vw; top: calc(var(--header) + 10px); }
+.p-gran-canaria .p-num span { color: var(--fg); }
+.p-gran-canaria h3 { font: 400 calc(var(--u) * 13)/1 var(--display); text-shadow: .05em .05em 0 var(--paper); }
+.p-gran-canaria h3 span { position: absolute; }
+.p-gran-canaria h3 span:first-child { left: 7vw; top: calc(var(--header) + 40px); }
+.p-gran-canaria h3 span:last-child { right: 6vw; top: 71%; }
+.p-gran-canaria .p-body { position: absolute; left: 4vw; bottom: 5%; width: 24%; }
+.p-gran-canaria .facts b { color: var(--ac); }
+.p-side { position: absolute; right: 6vw; top: calc(var(--header) + 12px); width: 19%; font: 400 max(20px, calc(var(--u) * 1.7))/1.15 var(--hand); transform: rotate(2deg); }
+
+/* 3 Lanzarote */
+.lava { position: absolute; inset: 0; background: var(--ac); }
+.lava img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; }
+.lava-a { filter: grayscale(1) contrast(1.45) brightness(.82); mix-blend-mode: multiply; }
+.lava-b { clip-path: circle(calc(var(--u) * 16) at var(--mx, 62%) var(--my, 52%)); filter: saturate(1.25); }
+.p-lanzarote::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(0deg, rgba(13, 11, 11, .9), transparent 42%); }
+.p-lanzarote .p-head { position: absolute; z-index: 2; left: 2.4vw; right: 2.4vw; top: calc(var(--header) - 4px); pointer-events: none; }
+.p-lanzarote h3 { color: var(--paper); font: 900 min(22.6vw, 39svh)/.86 var(--cond); letter-spacing: -.01em; text-align: center; text-transform: uppercase; }
+.p-lanzarote .p-num { justify-content: center; margin-top: 8px; }
+.p-lanzarote .p-num span { color: var(--paper); }
+.p-lanzarote .p-body { position: absolute; z-index: 2; left: 4vw; right: 7vw; bottom: 5%; display: grid; grid-template-columns: auto 1fr auto; align-items: end; gap: 34px; }
+.big-year { grid-column: 1; grid-row: 1 / 3; color: var(--paper); font: 900 calc(var(--u) * 9.4)/.86 var(--cond); }
+.big-year span { display: inline-block; margin: 0 .16em; color: var(--ac); font: 400 .5em/1 var(--display); }
+.p-lanzarote .p-tag { grid-column: 2; }
+.p-lanzarote .facts { grid-column: 2; grid-template-columns: 1fr 1fr; margin: 0; }
+.p-lanzarote .facts b { color: var(--paper); }
+.p-lanzarote .go { grid-column: 3; grid-row: 1 / 3; align-self: end; }
+.p-lanzarote .p-hint { right: 7vw; top: 57%; color: var(--paper); transform: rotate(-3deg); }
+
+/* 4 Fuerteventura */
+.p-fuerteventura { background: linear-gradient(180deg, #ffe08a, var(--bg) 62%); }
+.p-fuerteventura .p-head { position: absolute; z-index: 2; left: 3vw; right: 3vw; top: calc(var(--header) + 12px); }
+.p-fuerteventura h3 { color: var(--ac); font: 400 min(11vw, 21svh)/1.1 var(--display); text-align: left; white-space: nowrap; }
+.p-fuerteventura h3 span { display: inline-block; transform: translateX(calc(var(--w, 0) * var(--o) * 4vw)) rotate(calc(var(--w, 0) * var(--o) * 8deg)); }
+.p-fuerteventura .postal { position: absolute; z-index: 2; left: 6vw; top: 38%; width: 42%; aspect-ratio: 16 / 10; padding: calc(var(--u) * .8); background: var(--paper); box-shadow: calc(var(--u) * .7) calc(var(--u) * .7) 0 var(--fg); transform: rotate(-3deg); }
+.p-fuerteventura .postal img { width: 100%; height: 100%; object-fit: cover; filter: saturate(2.2) contrast(1.15); }
+.p-fuerteventura .p-body { position: absolute; z-index: 3; right: 7vw; top: 37%; width: 37%; }
+.p-fuerteventura .facts b { color: var(--ac); }
+.dune { position: absolute; left: 0; width: 100%; bottom: 0; }
+.dune.d3 { height: 44%; fill: #eb9a44; transform: translateX(calc(var(--p) * -3%)) scaleX(1.1); }
+.dune.d2 { height: 30%; fill: #d9772b; transform: translateX(calc(var(--p) * 3%)) scaleX(1.1); }
+.dune.d1 { z-index: 2; height: 16%; fill: var(--fg); }
+.p-fuerteventura .p-hint { right: 7vw; bottom: 3%; z-index: 3; color: var(--paper); transform: rotate(-2deg); }
+
+/* 5 La Palma */
+.p-la-palma { transition: background .6s; }
+.stars { position: absolute; inset: 0; width: 100%; height: 100%; fill: #fff; opacity: .55; transition: opacity .6s; }
+.stars .twinkle { animation: twinkle 3.5s ease-in-out infinite alternate; }
+.scope { position: absolute; z-index: 1; left: 4vw; top: 53%; width: calc(var(--u) * 42); aspect-ratio: 1; overflow: hidden; border-radius: 50%; box-shadow: 0 0 0 calc(var(--u) * .8) var(--ac), 0 0 0 calc(var(--u) * 2.2) var(--bg), 0 0 0 calc(var(--u) * 2.6) var(--ac); transform: translateY(-50%); transition: filter .6s, opacity .6s; }
+.scope img { width: 100%; height: 100%; object-fit: cover; transform: scale(calc(1.25 - var(--p) * .25)); }
+.p-la-palma .p-head { position: absolute; z-index: 2; right: 7vw; top: calc(var(--header) + 24px); left: 49%; }
+.p-la-palma h3 { color: var(--ac); font: 400 calc(var(--u) * 9.6)/1 var(--display); white-space: nowrap; }
+.p-la-palma .p-num span { color: var(--fg); }
+.p-la-palma .p-body { position: absolute; z-index: 2; right: 7vw; left: 49%; top: 43%; }
+.night { background: #02030f; }
+.night .stars { opacity: 1; }
+.night .scope { opacity: .1; filter: grayscale(1); }
+
+/* 6 La Gomera */
+.trunks { position: absolute; top: 0; bottom: 0; right: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(var(--u) * 1); width: 56%; padding-right: 1vw; }
+.trunks i { display: block; height: 118%; background: var(--img) 50% 50% / auto 118% no-repeat; }
+.trunks i:nth-child(1) { background-position: 24% 50%; margin-top: 7vh; transform: translateY(calc(var(--p) * -14%)); }
+.trunks i:nth-child(2) { background-position: 42% 50%; margin-top: -8vh; transform: translateY(calc(var(--p) * -3%)); }
+.trunks i:nth-child(3) { background-position: 58% 50%; margin-top: 5vh; transform: translateY(calc(var(--p) * -17%)); }
+.trunks i:nth-child(4) { background-position: 76% 50%; margin-top: -5vh; transform: translateY(calc(var(--p) * -6%)); }
+.p-la-gomera .p-head { position: absolute; z-index: 2; left: 4vw; top: calc(var(--header) + 20px); }
+.p-la-gomera h3 { color: var(--ac); font: 400 calc(var(--u) * 13.2)/1 var(--display); white-space: nowrap; text-shadow: .03em .03em 0 #052e1b; }
+.p-la-gomera .p-body { position: absolute; z-index: 2; left: 4vw; bottom: 5%; width: 38%; }
+.whistle { display: block; width: 100%; height: calc(var(--u) * 3.6); min-height: 30px; margin-top: 14px; overflow: visible; }
+.whistle path { fill: none; stroke: var(--ac); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; stroke-dasharray: 1; stroke-dashoffset: 0; }
+.whistle.play path { animation: draw 1.4s linear; }
+.toy-note { margin-top: 6px; font-size: max(15px, calc(var(--u) * 1.05)); line-height: 1.25; opacity: .86; }
+
+/* 7 El Hierro */
+.meridian { position: absolute; top: 0; bottom: 0; left: 48%; width: 5px; background: var(--ac); }
+.meridian span { position: absolute; right: 12px; top: 35%; color: var(--fg); writing-mode: vertical-rl; transform: rotate(180deg); font: 800 max(18px, calc(var(--u) * 1.4))/1 var(--cond); letter-spacing: .05em; text-transform: uppercase; white-space: nowrap; }
+.bent { position: absolute; right: -6vw; top: 12%; bottom: -3%; width: 54%; overflow: hidden; transform: skewX(-10deg); }
+.bent img { width: 130%; height: 100%; max-width: none; margin-left: -15%; object-fit: cover; object-position: 50% 40%; transform: skewX(10deg); }
+.p-el-hierro .p-head { position: absolute; z-index: 2; left: 4vw; top: calc(var(--header) + 16px); }
+.p-el-hierro h3 { color: var(--paper); font: 400 calc(var(--u) * 13.6)/1 var(--display); white-space: nowrap; text-shadow: .04em .04em 0 var(--fg); transform-origin: 0 100%; transform: skewX(calc(-12deg + var(--gust, 0) * 14deg)); transition: transform .2s; }
+.p-el-hierro .p-body { position: absolute; z-index: 2; left: 4vw; bottom: 5%; width: 39%; }
+.p-el-hierro .p-num span, .p-el-hierro .facts b { color: var(--fg); }
+
+/* 8 La Graciosa */
+.pano { position: absolute; top: 0; left: 0; right: 0; height: 46%; overflow: hidden; }
+.pano img { width: 100%; height: 124%; object-fit: cover; object-position: 50% 62%; transform: translateY(calc(var(--p) * -16%)); }
+.p-la-graciosa .p-head { position: absolute; z-index: 2; left: 4vw; right: 4vw; top: 33%; }
+.p-la-graciosa .p-num { position: absolute; left: 0; top: -44px; padding: 6px 10px; background: var(--paper); }
+.p-la-graciosa .p-num span { color: var(--ac); }
+.p-la-graciosa h3 { color: var(--ac); font: 400 calc(var(--u) * 13.4)/1 var(--display); white-space: nowrap; text-shadow: .03em .03em 0 var(--fg); }
+.p-la-graciosa .p-body { position: absolute; z-index: 2; left: 4vw; right: 7vw; top: 64%; display: grid; grid-template-columns: 1fr 1.1fr auto; align-items: start; gap: 40px; }
+.zeros { width: 100%; border-collapse: collapse; font: 800 max(21px, calc(var(--u) * 1.65))/1.1 var(--cond); letter-spacing: .02em; text-transform: uppercase; }
+.zeros th { padding: 4px 0; font-weight: 800; text-align: left; }
+.zeros td { padding: 4px 0; color: var(--ac); text-align: right; }
+.zeros tr { border-bottom: 3px dotted var(--fg); }
+.track { position: absolute; left: 0; right: 0; bottom: 4.4%; height: 5px; background: repeating-linear-gradient(90deg, #d8a860 0 28px, transparent 28px 44px); color: var(--fg); }
+.bike { position: absolute; left: calc(var(--p) * 92%); bottom: 2px; width: calc(var(--u) * 5.6); min-width: 58px; height: auto; }
+
+/* Riel de islas */
+.rail { position: fixed; z-index: 40; right: 10px; top: 50%; display: grid; gap: 2px; padding: 6px; background: var(--ink); opacity: 0; visibility: hidden; transform: translateY(-50%); transition: opacity .25s, visibility .25s; }
+.rail.show { opacity: 1; visibility: visible; }
+.rail a { position: relative; display: grid; place-items: center; width: 40px; height: 40px; color: var(--paper); }
+.rail svg { width: 28px; height: 28px; fill: currentColor; }
+.rail span { position: absolute; right: 100%; padding: 6px 10px; background: var(--ink); font: 800 18px/1 var(--cond); letter-spacing: .03em; text-transform: uppercase; white-space: nowrap; opacity: 0; pointer-events: none; }
+.rail a:hover span, .rail a:focus-visible span { opacity: 1; }
+.rail a[aria-current] { background: var(--paper); color: var(--ink); }
+
+/* Libreta */
+.notebook { position: relative; z-index: 9; display: grid; grid-template-columns: 1fr 1.5fr; gap: 5vw; align-items: center; padding: 14vh 5vw; background: var(--pink); }
+.notebook::before { content: ""; position: absolute; left: 0; right: 0; top: -21px; height: 22px; background: var(--pink); -webkit-mask: var(--teeth) 0 0 / 44px 22px repeat-x; mask: var(--teeth) 0 0 / 44px 22px repeat-x; }
+.nb-copy h2 { font: 900 clamp(56px, 7.4vw, 124px)/.92 var(--cond); text-transform: uppercase; }
+.nb-copy h2 em { display: block; margin-top: .08em; color: var(--paper); font: 400 .72em/1.05 var(--display); text-shadow: 3px 3px 0 var(--ink); text-transform: none; }
+.nb-copy > p { max-width: 460px; margin-top: 22px; font-size: 21px; line-height: 1.32; }
+.nb-copy .nb-scrawl { margin-top: 18px; font: 400 30px/1 var(--hand); transform: rotate(-3deg); }
+.nb-tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; padding: 0 14px; }
+.nb-tabs button { min-height: 44px; padding: 12px 10px 9px; border: 0; background: var(--bg); color: var(--fg); font: 800 19px/1 var(--cond); letter-spacing: .02em; text-transform: uppercase; transform: translateY(6px); transition: transform .15s; }
+.nb-tabs button:hover { transform: translateY(2px); }
+.nb-tabs button[aria-selected="true"] { transform: none; box-shadow: inset 0 -5px 0 var(--ac); }
+.nb-page { position: relative; padding: 34px 40px 36px 74px; background: var(--paper) repeating-linear-gradient(transparent 0 37px, rgba(20, 38, 200, .16) 37px 39px); box-shadow: 12px 12px 0 var(--ink); }
+.nb-page + .nb-page { margin-top: 28px; }
+.nb-page::before { content: ""; position: absolute; left: 22px; top: 0; bottom: 0; width: 18px; background: radial-gradient(circle at 9px 16px, var(--ink) 8px, transparent 9px) 0 0 / 18px 42px repeat-y; }
+.nb-head { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.nb-head h3 { color: var(--ac); font: 400 clamp(44px, 5vw, 76px)/1.05 var(--display); -webkit-text-stroke: 1px var(--ink); }
+.nb-head svg { width: 88px; height: 88px; flex: none; fill: var(--bg); stroke: var(--ink); stroke-width: 1.4; overflow: visible; }
+.nb-page dl { display: grid; grid-template-columns: 150px 1fr; gap: 12px 18px; margin: 16px 0 24px; }
+.nb-page dt { font: 800 21px/1.25 var(--cond); letter-spacing: .03em; text-transform: uppercase; }
+.nb-page dd { font: 400 24px/1.2 var(--hand); }
+.nb-page .go { --fg: var(--ink); background: var(--yellow); color: var(--ink); border-color: var(--ink); box-shadow: 5px 5px 0 var(--ink); }
+
+/* Postal */
+.closing { position: relative; z-index: 9; display: grid; grid-template-columns: 1fr 1.4fr; gap: 5vw; align-items: center; padding: 16vh 5vw 14vh; background: var(--cobalt); color: var(--paper); }
+.closing::before { content: ""; position: absolute; left: 0; right: 0; top: -21px; height: 22px; background: var(--cobalt); -webkit-mask: var(--teeth) 0 0 / 44px 22px repeat-x; mask: var(--teeth) 0 0 / 44px 22px repeat-x; }
+.closing h2 { font: 900 clamp(60px, 8vw, 136px)/.9 var(--cond); text-transform: uppercase; }
+.closing h2 em { color: var(--yellow); font: 400 .96em/1 var(--display); text-transform: none; }
+.closing-copy p { max-width: 460px; margin-top: 22px; font-size: 21px; line-height: 1.32; }
+.postcard { display: grid; grid-template-columns: 1.2fr 1fr; gap: 0; padding: 26px; background: var(--paper); color: var(--ink); box-shadow: 12px 12px 0 var(--ink); transform: rotate(1.2deg); }
+.pc-left { display: flex; flex-direction: column; gap: 12px; padding-right: 26px; border-right: 3px solid var(--ink); }
+.pc-from { font: 800 19px/1.1 var(--cond); letter-spacing: .03em; text-transform: uppercase; }
+.pc-left textarea { flex: 1; width: 100%; min-height: 230px; padding: 0; border: 0; resize: none; outline: none; background: repeating-linear-gradient(transparent 0 36px, var(--ink) 36px 37px); font: 400 27px/37px var(--hand); }
+.pc-left textarea:focus-visible { box-shadow: 0 0 0 3px var(--cobalt); }
+.pc-left textarea::placeholder { color: #6d6474; }
+.pc-right { display: grid; gap: 14px; justify-items: start; padding-left: 26px; }
+.pc-stamp { justify-self: end; display: grid; justify-items: center; width: 112px; padding: 10px; background: var(--bg); color: var(--fg); font: 800 15px/1 var(--cond); letter-spacing: .04em; text-align: center; text-transform: uppercase; outline: 3px dotted var(--ink); outline-offset: -2px; transform: rotate(3deg); }
+.pc-stamp svg { width: 66px; height: 66px; margin-bottom: 6px; fill: var(--ac); }
+.pc-right legend { padding: 0; font: 800 19px/1 var(--cond); letter-spacing: .03em; text-transform: uppercase; }
+.pc-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.pc-chips label { position: relative; cursor: pointer; }
+.pc-chips input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; }
+.pc-chips span { display: flex; align-items: center; min-height: 44px; padding: 7px 12px; border: 2px solid var(--ink); font: 800 17px/1 var(--cond); letter-spacing: .02em; text-transform: uppercase; }
+.pc-chips input:checked + span { background: var(--bg); color: var(--fg); box-shadow: 3px 3px 0 var(--ink); }
+.pc-chips input:focus-visible + span { outline: 3px solid var(--cobalt); outline-offset: 2px; }
+.pc-note { font-size: 15px; line-height: 1.25; }
+
+/* Pie */
+.site-footer { position: relative; z-index: 9; padding: 7vh 4vw 40px; background: var(--ink); color: var(--paper); }
+.no-name { color: var(--yellow); font: 400 clamp(64px, 14.4vw, 260px)/.98 var(--display); }
+.foot-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 30px; margin-top: 34px; padding-top: 16px; border-top: 3px solid var(--paper); font-size: 18px; }
+/* Enlaces del pie con 44 px de alto para el dedo */
+.foot-row a { display: inline-flex; align-items: center; min-height: 44px; }
+.credits { margin-top: 6px; font-size: 16px; }
+.credits summary { padding-block: 11px; cursor: pointer; }
+.credits p { max-width: 760px; margin: 12px 0; }
+.credits ul { display: grid; gap: 8px; line-height: 1.6; }
+
+/* Página legal */
+.legal { background: var(--paper); }
+.legal-head { padding: 20px 5vw 0; }
+.legal-main { max-width: 820px; margin: 0 auto; padding: 48px 20px 90px; }
+.legal-main h1 { font: 900 clamp(56px, 9vw, 112px)/.95 var(--cond); text-transform: uppercase; }
+.legal-main h1 em { color: var(--red); font: 400 .8em/1.1 var(--display); text-transform: none; }
+.legal-draft { margin-top: 24px; padding: 14px 18px; border: 3px solid var(--ink); background: var(--yellow); font-weight: 700; }
+.legal-index { display: flex; flex-wrap: wrap; gap: 0 24px; margin-top: 24px; font: 800 22px/1.1 var(--cond); letter-spacing: .03em; text-transform: uppercase; }
+.legal-index a { display: inline-flex; align-items: center; min-height: 44px; }
+.legal-main section { margin-top: 56px; padding-top: 22px; border-top: 6px solid var(--ink); scroll-margin-top: 12px; }
+.legal-main h2 { font: 400 clamp(38px, 6vw, 58px)/1.1 var(--display); }
+.legal-main h3 { margin-top: 28px; font: 800 26px/1.1 var(--cond); letter-spacing: .02em; text-transform: uppercase; }
+.legal-main section p { margin-top: 12px; }
+.legal-main section ul { display: grid; gap: 8px; margin-top: 12px; padding-left: 1.2em; list-style: disc; }
+.legal-main dl { display: grid; grid-template-columns: 150px 1fr; gap: 6px 18px; margin-top: 16px; }
+.legal-main dt { font-weight: 700; }
+.legal-main mark { padding: 0 6px; background: var(--yellow); color: var(--ink); }
+
+/* Guías (guias/): artículos largos sobre papel, con el mismo tono que los carteles */
+.guia { background: var(--paper); }
+.guia-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; padding: 14px 5vw; background: var(--ink); color: var(--paper); }
+.guia-marca { font: 400 30px/1 var(--display); text-decoration: none; }
+.guia-marca span { color: var(--yellow); }
+.guia-nav { display: flex; flex-wrap: wrap; gap: 0 20px; font: 800 20px/1 var(--cond); letter-spacing: .03em; text-transform: uppercase; }
+.guia-nav a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+.guia-nav a:hover, .guia-nav a[aria-current] { color: var(--yellow); }
+.guia-main { max-width: 760px; margin: 0 auto; padding: 28px 20px 90px; }
+.migas ol { display: flex; flex-wrap: wrap; gap: 4px 8px; font-size: 15px; }
+.migas a { display: inline-block; padding: 4px 0; }
+.migas li + li::before { content: "/"; margin-right: 8px; opacity: .5; }
+.guia-main h1 { margin-top: 26px; font: 900 clamp(44px, 8vw, 88px)/.95 var(--cond); text-transform: uppercase; }
+.guia-main h1 em { display: block; margin-top: 8px; color: var(--red); font: 400 .62em/1.1 var(--display); text-transform: none; }
+.guia-entrada { margin-top: 22px; font-size: 21px; line-height: 1.5; }
+.guia-fecha { margin-top: 14px; font-size: 15px; opacity: .75; }
+.en-corto { margin-top: 30px; padding: 18px 22px 20px; border: 3px solid var(--ink); background: var(--yellow); box-shadow: 6px 6px 0 var(--ink); }
+.guia-main .en-corto h2 { font: 800 24px/1.1 var(--cond); letter-spacing: .04em; text-transform: uppercase; }
+.en-corto ul { display: grid; gap: 8px; margin-top: 10px; padding-left: 1.2em; list-style: disc; }
+.guia-main section { margin-top: 52px; padding-top: 20px; border-top: 6px solid var(--ink); scroll-margin-top: 12px; }
+.guia-main h2 { font: 400 clamp(32px, 5.4vw, 48px)/1.1 var(--display); }
+.guia-main h3 { margin-top: 28px; font: 800 26px/1.1 var(--cond); letter-spacing: .02em; text-transform: uppercase; }
+.guia-main section p, .guia-main section > ul, .guia-main section > ol { margin-top: 12px; }
+.guia-main section > ul, .guia-main section > ol { display: grid; gap: 8px; padding-left: 1.2em; list-style: disc; }
+.guia-main section > ol { list-style: decimal; }
+.guia-main p a, .guia-main li a, .guia-main td a { text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.guia-tabla { margin-top: 18px; overflow-x: auto; }
+.guia-tabla table { width: 100%; border-collapse: collapse; font-size: 16px; }
+.guia-tabla caption { padding-bottom: 8px; text-align: left; font-size: 15px; opacity: .8; }
+.guia-tabla th, .guia-tabla td { padding: 9px 10px; border-bottom: 2px solid rgba(20, 12, 28, .2); text-align: left; vertical-align: top; }
+.guia-tabla thead th { border-bottom: 3px solid var(--ink); font: 800 17px/1.1 var(--cond); letter-spacing: .03em; text-transform: uppercase; }
+.guia-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.guia-cta .stamp-btn { background: var(--pink); }
+.guia-faq dt { margin-top: 20px; font-weight: 700; }
+.guia-faq dd { margin: 6px 0 0; }
+.guia-main .guia-lista { padding-left: 0; list-style: none; }
+.guia-lista { display: grid; gap: 18px; margin-top: 30px; }
+.guia-lista a { display: block; padding: 18px 20px; border: 3px solid var(--ink); background: #fff; box-shadow: 6px 6px 0 var(--ink); text-decoration: none; transition: transform .15s, box-shadow .15s; }
+.guia-lista a:hover { transform: translate(-2px, -2px); box-shadow: 8px 8px 0 var(--ink); }
+.guia-lista strong { display: block; font: 800 26px/1.05 var(--cond); text-transform: uppercase; }
+.guia-lista span { display: block; margin-top: 6px; }
+.guia-lista small { display: block; margin-top: 8px; color: #c9300a; font: 800 15px/1 var(--cond); letter-spacing: .06em; text-transform: uppercase; }
+.guia-main .guia-otras h2 { font: 800 28px/1.1 var(--cond); letter-spacing: .03em; text-transform: uppercase; }
+.guia-aviso { margin-top: 26px; padding: 14px 18px; border: 3px solid var(--ink); border-left-width: 12px; border-left-color: var(--red); background: #fff; }
+.guia-main .guia-fuentes h2 { font: 800 28px/1.1 var(--cond); letter-spacing: .03em; text-transform: uppercase; }
+.guia-main .guia-fuentes p, .guia-main .guia-fuentes ol { font-size: 15px; }
+.guia-main .guia-fuentes ol { padding-left: 1.9em; }
+.guia-fuentes li { overflow-wrap: anywhere; }
+.guia-todas { margin-top: 22px; font: 800 20px/1 var(--cond); letter-spacing: .04em; text-transform: uppercase; }
+.guia-todas a { display: inline-flex; align-items: center; min-height: 44px; }
+.guia-foot { padding: 26px 5vw 34px; background: var(--ink); color: var(--paper); }
+.guia-foot .foot-row { margin-top: 0; }
+@media (max-width: 480px) {
+  .guia-tabla table { font-size: 14px; }
+  .guia-tabla th, .guia-tabla td { padding: 8px 6px; }
+  .guia-nav { gap: 0 14px; font-size: 18px; }
+}
+
+/* Pasaje */
+.ticket { width: min(860px, calc(100% - 24px)); max-width: none; max-height: calc(100dvh - 24px); padding: 0; overflow: visible; border: 0; background: transparent; color: var(--ink); }
+.ticket[open] { display: grid; grid-template-columns: 200px 1fr; animation: deal .3s cubic-bezier(.2, 1.3, .4, 1); }
+.ticket::backdrop { background: color-mix(in srgb, var(--ink) 80%, transparent); }
+.ticket-close { position: absolute; z-index: 2; right: -6px; top: -6px; display: grid; place-items: center; width: 46px; height: 46px; padding: 0; border: 3px solid var(--ink); background: var(--yellow); color: var(--ink); box-shadow: 3px 3px 0 var(--ink); }
+.ticket-close svg { width: 22px; height: 22px; }
+.ticket-stub { position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; padding: 24px 22px; background: var(--bg); color: var(--fg); -webkit-mask: radial-gradient(circle at 100% 12px, transparent 8px, #000 9px) 0 -12px / 100% 32px; mask: radial-gradient(circle at 100% 12px, transparent 8px, #000 9px) 0 -12px / 100% 32px; }
+.ticket-stub p { font: 800 24px/1 var(--cond); letter-spacing: .04em; text-transform: uppercase; writing-mode: vertical-rl; transform: rotate(180deg); }
+.ticket-stub svg { width: 100%; height: auto; aspect-ratio: 1; fill: var(--ac); }
+.ticket-main { min-width: 0; max-height: calc(100dvh - 24px); overflow: auto; padding: 28px 34px 26px; background: var(--paper); }
+.ticket-to { font: 800 20px/1 var(--cond); letter-spacing: .05em; text-transform: uppercase; }
+.ticket h2 { margin-top: 2px; font: 400 clamp(46px, 7vw, 76px)/1.1 var(--display); color: var(--ink); }
+.ticket-intro { margin-top: 4px; font-size: 18px; line-height: 1.3; }
+.ticket-tabs { display: flex; gap: 6px; margin-top: 18px; border-bottom: 4px solid var(--ink); }
+.ticket-tab { flex: 1; padding: 11px 8px 9px; border: 0; background: transparent; font: 800 21px/1 var(--cond); letter-spacing: .03em; text-transform: uppercase; }
+.ticket-tab[aria-selected="true"] { background: var(--ink); color: var(--paper); }
+.ticket-panel { padding-top: 12px; }
+.rows { display: grid; gap: 8px; }
+.row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 14px; border: 3px solid var(--ink); text-decoration: none; transition: background .15s, color .15s; }
+.row:hover { background: var(--ink); color: var(--paper); }
+.row b { display: block; font: 900 28px/1 var(--cond); letter-spacing: .01em; }
+.row small { display: block; margin-top: 3px; font-size: 16px; line-height: 1.25; }
+.row strong { flex: none; font: 800 19px/1 var(--cond); letter-spacing: .03em; text-transform: uppercase; }
+.row .price { display: block; margin-top: 6px; font: 800 21px/1.1 var(--cond); font-style: normal; letter-spacing: .02em; }
+.rows-note { padding: 12px 14px; border: 3px dashed var(--ink); font-size: 17px; line-height: 1.3; }
+.ticket-origin { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px; margin-bottom: 12px; font: 800 19px/1 var(--cond); letter-spacing: .03em; text-transform: uppercase; }
+.ticket-origin select { min-height: 44px; padding: 6px 34px 6px 12px; border: 3px solid var(--ink); border-radius: 0; background: var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23140c1c' stroke-width='2.5'/%3E%3C/svg%3E") right 10px center / 12px no-repeat; color: var(--ink); font: 800 19px/1 var(--cond); letter-spacing: .03em; text-transform: uppercase; appearance: none; }
+.booker { width: min(640px, calc(100% - 24px)); }
+.booker[open] { grid-template-columns: 1fr; }
+.booker-fields { display: flex; flex-wrap: wrap; gap: 0 24px; margin-top: 18px; padding-top: 14px; border-top: 4px solid var(--ink); }
+.booker-fields .ticket-origin { flex: 1 1 220px; flex-wrap: nowrap; min-width: 0; }
+.booker-fields select { flex: 1; min-width: 0; }
+.booker-trip { margin-bottom: 4px; }
+.trip-type { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; padding: 0; border: 0; }
+.trip-type label { position: relative; cursor: pointer; }
+.trip-type input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.trip-type span { display: block; min-height: 44px; padding: 12px 14px 10px; border: 3px solid var(--ink); background: var(--paper); color: var(--ink); font: 800 19px/1 var(--cond); letter-spacing: .03em; text-transform: uppercase; }
+.trip-type input:checked + span { background: var(--ink); color: var(--yellow); box-shadow: 4px 4px 0 var(--red); }
+.trip-type input:focus-visible + span { outline: 3px solid var(--red); outline-offset: 3px; }
+.booker-dates { display: flex; flex-wrap: wrap; gap: 0 24px; }
+.booker-dates .ticket-origin { flex: 1 1 220px; flex-wrap: nowrap; min-width: 0; }
+.booker-dates input { flex: 1; min-width: 0; min-height: 44px; padding: 6px 10px; border: 3px solid var(--ink); border-radius: 0; background: var(--paper); color: var(--ink); font: 800 19px/1 var(--cond); letter-spacing: .03em; }
+.booker-dates .ticket-origin[hidden] { display: none; }
+.leaving { width: min(520px, calc(100% - 24px)); }
+.leaving h2 { font-size: clamp(38px, 6vw, 56px); }
+.leaving-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.leaving-go, .leaving-back { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 10px 16px 8px; border: 3px solid var(--ink); font: 800 21px/1 var(--cond); letter-spacing: .03em; text-transform: uppercase; text-decoration: none; cursor: pointer; }
+.leaving-go { flex: 1 1 220px; background: var(--ink); color: var(--yellow); box-shadow: 3px 3px 0 var(--red); }
+.leaving-go:hover { background: var(--red); color: var(--ink); box-shadow: 3px 3px 0 var(--ink); }
+.leaving-back { flex: 0 1 auto; background: var(--paper); color: var(--ink); }
+.leaving-back:hover { background: var(--yellow); }
+.leaving-go:focus-visible, .leaving-back:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+.booker-hint { margin: -2px 0 14px; font-size: 15px; line-height: 1.3; }
+.price-cal { margin: 4px 0 16px; padding: 12px; border: 3px solid var(--ink); }
+.price-cal[hidden] { display: none; }
+.price-cal-head, .price-cal-nav { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.price-cal-title { font: 800 20px/1 var(--cond); letter-spacing: .04em; text-transform: uppercase; }
+.price-cal-legs { display: flex; gap: 6px; }
+.price-cal-legs button, .price-cal-nav button { min-width: 44px; min-height: 44px; padding: 8px 10px 6px; border: 3px solid var(--ink); background: var(--paper); color: var(--ink); font: 800 17px/1 var(--cond); letter-spacing: .03em; text-transform: uppercase; cursor: pointer; }
+.price-cal-legs button[hidden] { display: none; }
+.price-cal-legs button[aria-pressed="true"] { background: var(--ink); color: var(--yellow); }
+.price-cal-nav { margin: 10px 0 6px; }
+.price-cal-nav button { font-size: 26px; padding: 2px 10px 6px; }
+.price-cal-nav button:disabled { opacity: .3; cursor: default; }
+.price-cal-month { font: 800 20px/1 var(--cond); letter-spacing: .03em; text-transform: uppercase; text-align: center; }
+.price-cal-week, .price-cal-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; }
+.price-cal-week { margin-bottom: 3px; font: 800 14px/1 var(--cond); text-align: center; }
+.price-cal-grid button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 46px; padding: 3px 0; border: 2px solid color-mix(in srgb, var(--ink) 25%, transparent); background: var(--paper); color: var(--ink); font: 800 17px/1 var(--cond); cursor: pointer; }
+.price-cal-grid small { min-height: 12px; font: 600 12px/1 var(--body); letter-spacing: -.02em; }
+.price-cal-grid button:disabled { border-color: transparent; color: color-mix(in srgb, var(--ink) 35%, var(--paper)); cursor: default; }
+.price-cal-grid button:disabled small { display: none; }
+.price-cal-grid button:not(:disabled):hover { border-color: var(--ink); }
+.price-cal-grid button:focus-visible, .price-cal-legs button:focus-visible, .price-cal-nav button:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+.price-cal-grid .is-cheap { border-color: var(--ink); background: color-mix(in srgb, var(--yellow) 40%, var(--paper)); }
+.price-cal-grid .is-cheapest { border: 3px solid var(--ink); background: var(--yellow); }
+.price-cal-grid .is-cheapest small { font-weight: 700; }
+.price-cal-grid button[aria-pressed="true"] { border-color: var(--ink); background: var(--ink); color: var(--yellow); box-shadow: 3px 3px 0 var(--red); }
+.price-cal-status { min-height: 1.3em; margin: 8px 0 4px; font-size: 15px; line-height: 1.3; }
+.price-cal-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 14px; }
+.price-cal-legend span { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.price-cal-key { display: inline-block; width: 16px; height: 16px; border: 2px solid var(--ink); }
+.price-cal-key.is-cheapest { background: var(--yellow); border-width: 3px; }
+.price-cal-key.is-cheap { background: color-mix(in srgb, var(--yellow) 40%, var(--paper)); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.ticket-aviso { margin-bottom: 12px; padding: 10px 12px; border-left: 6px solid var(--red); background: #fff; color: var(--ink); font-size: 15px; line-height: 1.4; }
+.ticket-source { margin-top: 12px; font-size: 15px; line-height: 1.3; }
+
+/* Portada de España: mapa por comunidades */
+.hero-espana { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); align-items: center; gap: 3vw; height: auto; min-height: 100svh; padding: calc(var(--header) + 16px) 4vw 7vh; }
+.espana-copy { position: relative; z-index: 2; display: grid; justify-items: start; }
+.hero-espana h1 { justify-items: start; margin-top: 10px; }
+.hero-espana .h-a { font-size: min(9.6vw, 17svh); }
+.hero-espana .h-b { font-size: min(4vw, 6.6svh); }
+.espana-sub { max-width: 560px; margin-top: 22px; padding: 12px 16px; background: var(--paper); font-size: 19px; line-height: 1.3; box-shadow: 5px 5px 0 var(--ink); }
+.espana-go { display: flex; flex-wrap: wrap; gap: 14px 18px; margin-top: 26px; }
+.espana-go .stamp-btn { background: var(--bg); color: var(--fg); border-color: var(--ink); font-size: 30px; }
+.espana-go small { display: block; margin-top: 4px; color: var(--fg); font-size: 17px; letter-spacing: .06em; }
+.espana-sea { position: relative; z-index: 2; padding: 34px 18px 16px; background: var(--cobalt); box-shadow: 10px 10px 0 var(--ink); transform: rotate(1deg); }
+.espana-sea .waves { inset: -16px 0 auto; }
+.spain { display: block; width: 100%; height: auto; overflow: visible; }
+.vecino { fill: #2f58f0; }
+.ccaa { fill: url(#rayado); stroke: var(--ink); stroke-width: 1; stroke-linejoin: round; transition: fill .15s; }
+.ccaa:hover { fill: var(--paper); }
+.ccaa-nombre { fill: var(--paper); font: 700 14px var(--cond); letter-spacing: .04em; text-transform: uppercase; opacity: .8; }
+.inset { fill: none; stroke: var(--paper); stroke-width: 1.4; stroke-dasharray: 5 4; }
+.ccaa-on { outline: none; cursor: pointer; }
+.ccaa-on .isle-rim { stroke-width: 3; }
+.ccaa-on text { fill: var(--yellow); font: 900 22px var(--cond); letter-spacing: .04em; text-transform: uppercase; paint-order: stroke; stroke: var(--ink); stroke-width: 5px; stroke-linejoin: round; }
+.ccaa-on:hover .isle-rim, .ccaa-on:focus-visible .isle-rim { fill: var(--yellow); stroke: var(--yellow); }
+.ccaa-on:hover text, .ccaa-on:focus-visible text { fill: var(--paper); }
+.ccaa-on:focus-visible .isle-rim { stroke-width: 9; }
+.ccaa-on:focus-visible image { opacity: .3; }
+.ccaa-mini text { font-size: 14px; stroke-width: 3.4px; letter-spacing: .02em; }
+.espana-legend { display: flex; align-items: center; gap: 10px; margin-top: 8px; color: var(--paper); font: 400 22px/1 var(--hand); }
+.espana-legend i { width: 26px; height: 18px; border: 2px solid var(--ink); background: repeating-linear-gradient(45deg, var(--paper) 0 5px, #ffd9c7 5px 7px); }
+
+/* Portada: un cartel por destino */
+.destinos { position: relative; z-index: 2; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; padding: 12vh 4vw; background: var(--ink); }
+.dest { position: relative; display: grid; align-content: end; gap: 10px; min-height: 86svh; padding: 34px; overflow: hidden; background: var(--bg); color: var(--fg); text-decoration: none; box-shadow: 10px 10px 0 var(--ac); transition: transform .2s, box-shadow .2s; }
+.dest:hover { transform: translate(-4px, -4px); box-shadow: 14px 14px 0 var(--ac); }
+.dest > span { position: relative; z-index: 2; }
+.dest-photo { position: absolute; z-index: 1; overflow: hidden; background: var(--ac); }
+.dest-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
+.dest:hover .dest-photo img { transform: scale(1.06); }
+.dest-arch { right: 8%; top: 0; width: 56%; height: 58%; border-radius: 0 0 50vw 50vw; }
+.dest-sun { right: 6%; top: 6%; width: 52%; aspect-ratio: 1; border-radius: 50%; box-shadow: 0 0 0 12px var(--bg), 0 0 0 18px var(--fg); }
+.dest-sun img { object-position: 50% 60%; }
+.dest-num { position: absolute !important; left: 34px; top: 26px; font: 900 clamp(90px, 12vw, 200px)/.8 var(--cond); color: var(--ac); }
+.dest-num small { display: block; color: var(--fg); font-size: .2em; letter-spacing: .06em; text-transform: uppercase; }
+.dest-name { font: 400 clamp(56px, 7.4vw, 128px)/1 var(--display); color: var(--ac); text-shadow: .04em .04em 0 var(--paper); }
+.dest[data-isle="ibiza"] .dest-name { color: var(--paper); text-shadow: .04em .04em 0 var(--fg); }
+.dest-tag { max-width: 480px; font: 400 clamp(24px, 2.2vw, 34px)/1.1 var(--display); }
+.dest-isles { max-width: 520px; font: 800 19px/1.3 var(--cond); letter-spacing: .04em; text-transform: uppercase; }
+.dest-cta { display: inline-flex; align-items: center; gap: 12px; justify-self: start; margin-top: 10px; padding: 14px 20px; border: 3px solid var(--fg); background: var(--ac); color: var(--on-ac); font: 800 24px/1 var(--cond); letter-spacing: .02em; text-transform: uppercase; box-shadow: 5px 5px 0 var(--fg); }
+.dest-cta svg { width: 22px; height: 22px; }
+.dest-next { grid-column: 1 / -1; min-height: 0; align-content: center; justify-items: start; padding: 44px 34px; border: 4px dashed var(--paper); background: transparent; color: var(--paper); box-shadow: none; }
+.dest-next:hover { transform: none; box-shadow: none; }
+.dest-next .dest-num { position: static !important; color: var(--yellow); font-size: clamp(90px, 10vw, 160px); }
+.dest-next .dest-name { color: var(--pink); text-shadow: none; }
+.dest-next .stamp-btn { margin-top: 10px; background: var(--yellow); color: var(--ink); box-shadow: 5px 5px 0 var(--pink); }
+
+@media (max-width: 999px), (max-height: 639px) {
+  .hero-espana { grid-template-columns: 1fr; padding: calc(var(--header) + 8px) 16px 56px; gap: 40px; }
+  .hero-espana .h-a { font-size: 17vw; }
+  .hero-espana .h-b { font-size: 6.6vw; white-space: normal; }
+  .espana-go .stamp-btn { font-size: 26px; }
+  .espana-sea { padding: 30px 10px 12px; transform: none; box-shadow: 7px 7px 0 var(--ink); }
+  .ccaa-on text { font-size: 26px; }
+  .ccaa-mini text { font-size: 17px; stroke-width: 4px; }
+  .destinos { grid-template-columns: 1fr; padding: 70px 16px; gap: 30px; }
+  .dest { min-height: 120vw; padding: 22px; }
+  .dest-num { left: 22px; top: 18px; }
+  .dest-next { min-height: 0; }
+}
+
+/* Baleares: mapa del hero */
+.map-baleares { top: 18px; right: 8vw; bottom: 8px; width: auto; max-width: 84vw; height: calc(100% - 26px); aspect-ratio: 312 / 196; }
+.hero-baleares .sea-note { left: 5vw; top: 70px; }
+.islet .isle-rim { fill: var(--paper); opacity: .55; }
+.islet text { fill: var(--paper); font: 800 8px var(--cond); letter-spacing: .04em; text-transform: uppercase; opacity: .8; }
+
+/* B1 Mallorca: la carretera de la sierra se dibuja al bajar */
+.road { position: absolute; z-index: 1; left: 2vw; top: 0; width: 14vw; height: 100%; overflow: visible; }
+.road path { fill: none; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.road-bed { stroke: color-mix(in srgb, var(--fg) 18%, transparent); stroke-width: 26; }
+.road-line { stroke: var(--ac); stroke-width: 6; stroke-dasharray: 1; stroke-dashoffset: calc(1 - var(--p) * 1.25); }
+.terrace { position: absolute; right: 0; top: 0; bottom: 0; width: 50%; overflow: hidden; border-radius: 0 0 0 40vw; background: var(--ac); }
+.terrace img { width: 100%; height: 116%; object-fit: cover; object-position: 50% 50%; transform: translateY(calc(var(--p) * -12%)); }
+.p-mallorca .p-head { position: absolute; z-index: 2; left: 20vw; top: calc(var(--header) + 16px); }
+.p-mallorca h3 { color: var(--ac); font: 400 calc(var(--u) * 14)/1 var(--display); white-space: nowrap; text-shadow: .04em .04em 0 var(--on-ac); }
+.p-mallorca .p-body { position: absolute; z-index: 2; left: 20vw; bottom: 6%; width: 28%; }
+.p-mallorca .p-hint { left: 20vw; top: 40%; color: var(--ac); transform: rotate(-4deg); }
+
+/* B2 Menorca: el Camí de Cavalls da la vuelta a la isla */
+.cami { position: absolute; z-index: 1; left: 4vw; top: 56%; width: 44%; transform: translateY(-50%); }
+.cami svg { display: block; width: 100%; height: auto; overflow: visible; }
+.cami-land { fill: color-mix(in srgb, var(--fg) 14%, transparent); }
+.cami-path { fill: none; stroke: var(--ac); stroke-width: .7; stroke-dasharray: 1.2 1; stroke-dashoffset: calc(var(--p) * -40); }
+.cami-km { position: absolute; right: 0; bottom: -30%; color: var(--ac); font: 900 calc(var(--u) * 3)/1 var(--cond); text-transform: uppercase; }
+.cami-km b { font: 400 calc(var(--u) * 9)/1 var(--display); }
+.porthole { position: absolute; z-index: 2; right: 6vw; top: calc(var(--header) + 4vh); width: calc(var(--u) * 23); aspect-ratio: 1; overflow: hidden; border-radius: 50%; background: var(--ac); box-shadow: 0 0 0 calc(var(--u) * .9) var(--fg), calc(var(--u) * 1.4) calc(var(--u) * 1.4) 0 calc(var(--u) * .9) var(--on-ac); }
+.porthole img { width: 100%; height: 100%; object-fit: cover; transform: scale(calc(1.2 - var(--p) * .2)); }
+.p-menorca .p-head { position: absolute; z-index: 2; left: 4vw; top: calc(var(--header) + 12px); }
+.p-menorca h3 { color: var(--fg); font: 400 calc(var(--u) * 13)/1 var(--display); white-space: nowrap; text-shadow: .04em .04em 0 var(--on-ac); }
+.p-menorca .p-body { position: absolute; z-index: 2; right: 6vw; bottom: 6%; width: 34%; }
+
+/* B3 Ibiza: el sol se pone detrás de Es Vedrà al bajar */
+.p-ibiza { background: linear-gradient(180deg, #ffd36b 0%, var(--bg) 45%, #b8245a 78%, #4a1650 100%); }
+.sunset { position: absolute; z-index: 1; left: 50%; top: 16%; width: calc(var(--u) * 50); aspect-ratio: 1; overflow: hidden; border-radius: 50%; background: var(--ac); transform: translate(-50%, calc(var(--p) * 22%)); }
+.sunset img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+.sunset-lines { position: absolute; z-index: 1; left: 0; right: 0; top: 58%; height: 22%; background: repeating-linear-gradient(180deg, transparent 0 14px, #b8245a 14px 22px, transparent 22px 34px, #8e1d5a 34px 44px); }
+.p-ibiza .p-head { position: absolute; z-index: 2; left: 2.4vw; right: 2.4vw; top: calc(var(--header) - 6px); pointer-events: none; }
+.p-ibiza h3 { color: var(--fg); font: 900 min(24vw, 40svh)/.86 var(--cond); letter-spacing: -.01em; text-align: center; text-transform: uppercase; mix-blend-mode: multiply; }
+.p-ibiza .p-num { justify-content: center; margin-top: 6px; }
+.p-ibiza .p-num span { color: var(--paper); }
+.p-ibiza .p-body { position: absolute; z-index: 2; left: 4vw; right: 6vw; bottom: 5%; display: grid; grid-template-columns: 1fr 1.5fr auto; align-items: end; gap: 34px; color: var(--paper); }
+.p-ibiza .facts { grid-template-columns: 1fr 1fr; margin: 0; }
+.p-ibiza .facts b { color: var(--yellow); }
+.p-ibiza .facts li { padding: 8px 10px; background: color-mix(in srgb, #2a0a4a 82%, transparent); }
+.p-ibiza .p-tag { text-shadow: 2px 2px 0 #2a0a4a; }
+.p-ibiza .go { --fg: var(--paper); }
+
+/* B4 Formentera: como La Graciosa, en bici */
+.p-formentera .p-head { position: absolute; z-index: 2; left: 4vw; right: 4vw; top: 33%; }
+.p-formentera .p-num { position: absolute; left: 0; top: -44px; padding: 6px 10px; background: var(--paper); }
+.p-formentera h3 { color: var(--ac); font: 400 calc(var(--u) * 13.4)/1 var(--display); white-space: nowrap; text-shadow: .03em .03em 0 var(--fg); }
+.p-formentera .p-body { position: absolute; z-index: 2; left: 4vw; right: 7vw; top: 64%; display: grid; grid-template-columns: 1fr 1.1fr auto; align-items: start; gap: 40px; }
+.p-formentera .track { background: repeating-linear-gradient(90deg, #f2e2b8 0 28px, transparent 28px 44px); }
+
+@media (max-width: 999px), (max-height: 639px) {
+  .map-baleares { top: auto; right: auto; bottom: auto; width: 100%; max-width: none; height: auto; }
+  .islet text { font-size: 11px; }
+  .p-mallorca .road { display: none; }
+  .p-mallorca .terrace { height: 100vw; max-height: 520px; border-radius: 0 0 0 50vw; margin: 0 -20px; width: calc(100% + 40px) !important; }
+  .terrace img { height: 100%; transform: none; }
+  .poster.p-formentera h3 { font-size: 13.4vw !important; }
+  .p-mallorca .p-hint { display: none; }
+  .cami { order: 2; margin: 0 auto; max-width: 460px; }
+  .cami-km { position: absolute !important; right: 0 !important; bottom: -24% !important; left: auto !important; top: auto !important; width: auto !important; font-size: 24px; }
+  .cami-km b { font-size: 64px; }
+  .p-menorca .porthole { width: min(100%, 420px) !important; align-self: center; box-shadow: 0 0 0 8px var(--fg), 14px 14px 0 8px var(--on-ac); }
+  .p-ibiza .sunset { width: min(100%, 440px) !important; align-self: center; transform: none; }
+  .p-ibiza .sunset-lines { display: none; }
+  .p-ibiza h3 { font-size: 24vw !important; line-height: .9 !important; text-align: left; mix-blend-mode: normal; }
+  .p-ibiza .p-num { justify-content: flex-start; }
+  .p-ibiza .p-body { display: block; }
+  .p-ibiza .facts { grid-template-columns: 1fr; margin: 14px 0 18px; }
+  .p-formentera { padding-bottom: 118px; }
+  .p-formentera .p-num { position: static; background: none; padding: 0; }
+  .p-formentera .p-body { display: block; }
+  .p-formentera .track { position: absolute !important; bottom: 58px !important; left: 0 !important; right: 0 !important; }
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes swell { to { transform: translateX(46px); } }
+@keyframes bob { to { transform: translateY(-1.6px) rotate(.5deg); } }
+@keyframes twinkle { to { opacity: .2; } }
+@keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes deal { from { transform: translateY(30px) rotate(-3deg); opacity: 0; } }
+
+/* Península (Andalucía, Comunitat Valenciana): mapa de provincias en el hero */
+.map-region { top: 18px; right: 6vw; bottom: 8px; width: auto; max-width: 84vw; height: calc(100% - 26px); }
+.hero-region .sea-note { left: 5vw; top: 70px; }
+.hero-region .h-a { font-size: min(10.2vw, 16svh); white-space: nowrap; }
+.hero-region .h-b { font-size: min(4.6vw, 7svh); }
+.map-andalucia .isle text { font-size: 15px; stroke-width: 3.4px; }
+.map-andalucia .isle-rim { stroke-width: 3; }
+.map-valenciana .isle text { font-size: 7.5px; stroke-width: 1.8px; }
+.map-valenciana .isle-rim { stroke-width: 1.6; }
+.map-valenciana .isle-shadow { transform: translate(1.2px, 1.5px); }
+.map-std .isle text { font-size: 15px; stroke-width: 3.4px; }
+.map-std .isle-rim { stroke-width: 3; }
+
+/* Península: carteles de provincia. Tres composiciones que se alternan (arco, ojo de buey, franja)
+   y la silueta de la provincia de fondo */
+.pz .p-head { position: absolute; z-index: 2; left: 4vw; top: calc(var(--header) + 12px); }
+.pz h3 { color: var(--ac); font: 400 calc(var(--u) * 12.5)/1 var(--display); white-space: nowrap; text-shadow: .04em .04em 0 var(--on-ac); }
+.pz .p-body { position: absolute; z-index: 2; left: 4vw; bottom: 6%; width: 36%; }
+.pz-shape { position: absolute; z-index: 0; right: -6vw; bottom: -8vh; width: 62vw; height: 90%; fill: color-mix(in srgb, var(--fg) 9%, transparent); transform: rotate(-5deg) translateY(calc(var(--p) * -5%)); pointer-events: none; }
+.pz figure { z-index: 1; overflow: hidden; background: var(--ac); }
+.pz figure img { width: 100%; height: 100%; object-fit: cover; }
+.pz-arch { position: absolute; right: 6vw; top: 0; width: 42%; height: 80%; border-radius: 0 0 40vw 40vw; box-shadow: 14px 14px 0 var(--on-ac); }
+.pz-arch img { height: 116%; transform: translateY(calc(var(--p) * -12%)); }
+.pz-b .p-head { left: auto; right: 5vw; text-align: right; }
+.pz-b .p-num { justify-content: flex-end; }
+.pz-b .p-body { left: auto; right: 6vw; width: 38%; }
+.pz-round { position: absolute; left: 6vw; top: calc(var(--header) + 5vh); width: calc(var(--u) * 42); aspect-ratio: 1; border-radius: 50%; box-shadow: 0 0 0 calc(var(--u) * 1.2) var(--ac), 18px 18px 0 calc(var(--u) * 1.2) var(--on-ac); }
+.pz-round img { transform: scale(calc(1.2 - var(--p) * .2)); }
+.pz-band { position: absolute; left: 0; right: 0; top: calc(var(--header) + var(--u) * 14); height: 28%; border-block: 6px solid var(--ac); }
+.pz-band img { height: 130%; transform: translateY(calc(var(--p) * -18%)); }
+.pz-c .p-body { left: 4vw; right: 6vw; width: auto; display: grid; grid-template-columns: 1.1fr 1.7fr auto; align-items: end; gap: 34px; }
+.pz-c .facts { grid-template-columns: 1fr 1fr; margin: 0; }
+
+@media (max-width: 1250px) {
+  .main-nav { font-size: 17px; }
+  .main-nav a { padding: 15px 11px; }
+  .hero-sub { justify-self: start; max-width: 66vw; }
+  .sea-note { display: none; }
+}
+
+/* Con pantalla ancha y alta los carteles se apilan; si no, fluyen uno tras otro */
+@media (min-width: 1000px) and (min-height: 640px) {
+  .stage { height: 235svh; margin-bottom: -100svh; }
+  .stage:last-of-type { height: 135svh; margin-bottom: 0; }
+  .poster { position: sticky; top: 0; height: 100svh; min-height: 0; }
+}
+
+@media (max-width: 999px), (max-height: 639px) {
+  .site-header { inset: 8px 10px auto; }
+  .logo { height: 48px; }
+  .menu-toggle { position: relative; z-index: 2; display: grid; place-content: center; gap: 7px; width: 48px; height: 48px; padding: 0; border: 0; background: var(--ink); }
+  .menu-toggle span { display: block; width: 26px; height: 4px; background: var(--yellow); transition: transform .2s; }
+  .menu-toggle[aria-expanded="true"] span:first-child { transform: translateY(5.5px) rotate(45deg); }
+  .menu-toggle[aria-expanded="true"] span:last-child { transform: translateY(-5.5px) rotate(-45deg); }
+  .main-nav { position: fixed; inset: 0; display: none; flex-direction: column; align-items: stretch; justify-content: center; padding: 80px 20px 30px; background: var(--red); color: var(--ink); font-size: clamp(46px, 13vw, 92px); line-height: .95; }
+  .main-nav.open { display: flex; }
+  .main-nav a { padding: 12px 0; white-space: normal; }
+  .main-nav .nav-cta { margin-top: 12px; padding: 12px 16px; background: var(--ink); color: var(--yellow); }
+  .main-nav .nav-book { margin-top: 12px; padding: 12px 16px; background: var(--yellow); color: var(--ink); }
+
+  .hero { height: auto; }
+  .h-a { font-size: 19.4vw; }
+  .h-b { padding: 0 .12em .04em; font-size: 7.3vw; white-space: nowrap; }
+  .hero-sub { flex-direction: column; align-items: center; gap: 18px; }
+  .hero-sea { flex: none; padding: 44px 8px 18px; }
+  .map { position: relative; right: auto; bottom: auto; width: 100%; }
+  .isle text { font-size: 13px; }
+  .sea-note { display: none; }
+
+  .poster { display: flex; flex-direction: column; gap: 22px; padding: 96px 20px 44px; --u: 1.2px; }
+  .poster > * { position: relative !important; inset: auto !important; left: auto !important; right: auto !important; top: auto !important; bottom: auto !important; width: 100% !important; transform: none; }
+  .poster h3 { font-size: 16.5vw !important; line-height: 1.08 !important; white-space: normal !important; transform: none; }
+  .p-head { order: 1; }
+  .poster figure, .wheel-wrap, .trunks, .pano { order: 2; }
+  .p-body { order: 3; }
+  .p-side, .p-hint { order: 4; }
+  .facts { margin: 14px 0 18px; }
+
+  .alti { display: none; }
+  .p-tenerife .arch { height: 112vw; max-height: 560px; }
+  .p-tenerife .arch img { height: 100%; transform: none; }
+  .p-gran-canaria { padding-bottom: 44px; }
+  .p-gran-canaria .wheel-wrap { width: 100% !important; aspect-ratio: 1; transform: none; }
+  .p-gran-canaria .p-head { pointer-events: auto; }
+  .p-gran-canaria .p-num { position: static; max-width: none; }
+  .p-gran-canaria h3 span { position: static; display: block; }
+  .p-lanzarote { min-height: 0; padding-top: 110px; }
+  .p-lanzarote > .lava { position: absolute !important; inset: 0 !important; height: 100%; }
+  .lava-b { clip-path: circle(130px at var(--mx, 62%) var(--my, 52%)); }
+  .p-lanzarote h3 { font-size: 22vw !important; line-height: .9 !important; mix-blend-mode: normal; text-align: left; text-shadow: 3px 3px 0 var(--ink); }
+  .p-lanzarote .p-num { justify-content: flex-start; }
+  .p-lanzarote::after { background: rgba(13, 11, 11, .4); }
+  .p-lanzarote .p-head, .p-lanzarote .p-body, .p-lanzarote .p-hint { z-index: 2; }
+  .p-lanzarote .p-body { display: block; margin-top: 44vw; }
+  .big-year { font-size: 22vw; }
+  .p-lanzarote .facts { grid-template-columns: 1fr; }
+  .p-fuerteventura { padding-bottom: 96px; }
+  .p-fuerteventura h3 { font-size: 11.6vw !important; white-space: nowrap !important; text-align: left; }
+  .p-fuerteventura .postal { padding: 8px; box-shadow: 8px 8px 0 var(--fg); }
+  .p-fuerteventura .dune { position: absolute !important; bottom: 0 !important; left: 0 !important; width: 100% !important; }
+  .p-fuerteventura .dune.d3 { height: 90px; }
+  .p-fuerteventura .dune.d2 { height: 70px; }
+  .p-fuerteventura .dune.d1 { height: 40px; }
+  .p-fuerteventura .p-hint { display: none; }
+  .p-la-palma .stars { position: absolute !important; inset: 0 !important; height: 100%; }
+  .p-la-palma .scope { width: min(100%, 460px) !important; align-self: center; box-shadow: 0 0 0 6px var(--ac), 0 0 0 16px var(--bg), 0 0 0 20px var(--ac); margin: 12px 0; }
+  .p-la-gomera .trunks { height: 104vw; max-height: 520px; overflow: hidden; padding: 0; gap: 6px; margin: 0 -20px; width: calc(100% + 40px) !important; }
+  .trunks i { transform: none !important; }
+  .whistle { height: 40px; }
+  .meridian { display: none; }
+  .p-el-hierro .bent { width: calc(100% + 40px) !important; margin-left: -20px; height: 92vw; max-height: 520px; }
+  .bent img { width: 100%; margin-left: 0; transform: none; }
+  .p-el-hierro h3 { transform-origin: 0 100%; transform: skewX(calc(-10deg + var(--gust, 0) * 10deg)); }
+  .pano { height: 62vw; max-height: 420px; margin: 0 -20px; width: calc(100% + 40px) !important; }
+  .pano img { height: 100%; transform: none; }
+  .p-la-graciosa { padding-bottom: 118px; }
+  .p-la-graciosa .p-num { position: static; background: none; padding: 0; }
+  .p-la-graciosa .p-body { display: block; }
+  .zeros { margin: 16px 0 22px; }
+  .p-la-graciosa .track { position: absolute !important; bottom: 58px !important; left: 0 !important; right: 0 !important; }
+  .bike { width: 58px; }
+
+  .rail { top: auto; bottom: 0; left: 0; right: 0; display: flex; justify-content: space-between; padding: 3px 4px; transform: none; }
+  .rail a { width: auto; flex: 1; height: 42px; }
+  .rail span { display: none; }
+
+  .feels, .notebook, .closing, .postcard { grid-template-columns: 1fr; }
+  .feel { min-height: 170px; }
+  .feel-b { transform: rotate(1deg); }
+  .mani-foot { flex-direction: column; align-items: flex-start; }
+  .notebook { gap: 44px; }
+  .closing { gap: 40px; padding-bottom: 12vh; }
+  .pc-left { padding: 0 0 18px; border-right: 0; border-bottom: 3px solid var(--ink); }
+  .pc-left textarea { min-height: 188px; }
+  .pc-right { padding: 18px 0 0; }
+}
+
+/* Península en pantallas pequeñas: el mapa a lo ancho y los carteles uno tras otro */
+@media (max-width: 999px), (max-height: 639px) {
+  .hero-region .h-a { font-size: 15.4vw; white-space: normal; }
+  .hero-region .h-b { margin-top: .4em; font-size: 6.6vw; white-space: normal; }
+  .map-region { position: relative; top: auto; right: auto; bottom: auto; width: 100%; max-width: none; height: auto; }
+  .map-andalucia .isle text { font-size: 24px; stroke-width: 5px; }
+  .map-valenciana { width: auto; height: min(118vw, 560px); margin: 0 auto; }
+  .map-valenciana .isle text { font-size: 9px; stroke-width: 2.2px; }
+  .map-std .isle text { font-size: 22px; stroke-width: 4.6px; }
+  .map-std { width: auto; max-width: 100%; height: min(96vw, 520px); margin: 0 auto; }
+  .pz-shape { display: none; }
+  .pz-b .p-head { text-align: left; }
+  .pz-b .p-num { justify-content: flex-start; }
+  .pz-arch { height: 100vw; max-height: 520px; border-radius: 0 0 50vw 50vw; box-shadow: 8px 8px 0 var(--on-ac); }
+  .pz-arch img, .pz-round img, .pz-band img { height: 100%; transform: none; }
+  .pz-round { width: min(100%, 420px) !important; align-self: center; box-shadow: 0 0 0 8px var(--ac), 12px 12px 0 8px var(--on-ac); margin: 8px 0; }
+  .pz-band { height: 62vw; max-height: 420px; margin: 0 -20px; width: calc(100% + 40px) !important; }
+  .pz-c .p-body { display: block; }
+  .pz-c .facts { grid-template-columns: 1fr; margin: 14px 0 18px; }
+}
+
+@media (max-width: 640px) {
+  body { font-size: 17px; }
+  .banner { font-size: 15px; }
+  .ticker-in { font-size: 40px; }
+  .ticker b { width: 76px; height: 16px; }
+  .manifesto { padding: 76px 20px 72px; }
+  .mani-big { font-size: min(58px, 14vw); }
+  .notebook, .closing { padding: 80px 20px; }
+  .nb-tabs { grid-template-columns: repeat(3, 1fr); gap: 3px; padding: 0 4px; }
+  .nb-tabs button { font-size: 17px; padding: 10px 4px 8px; }
+  .nb-page { padding: 24px 18px 26px 42px; }
+  .nb-page::before { left: 10px; width: 16px; background-size: 16px 42px; }
+  .nb-head { flex-wrap: wrap; gap: 4px 10px; }
+  .nb-head h3 { font-size: min(44px, 9vw); }
+  .nb-head svg { width: 58px; height: 58px; }
+  .nb-page dl { grid-template-columns: 1fr; gap: 0; }
+  .nb-page dd { margin-bottom: 12px; }
+  .postcard { padding: 18px; transform: none; box-shadow: 8px 8px 0 var(--ink); }
+  .no-name { font-size: 19.5vw; }
+  .ticket[open] { grid-template-columns: 1fr; }
+  .ticket-stub { display: none; }
+  .ticket-main { padding: 22px 18px; }
+  .ticket-tab { font-size: 18px; padding: 10px 4px 8px; }
+  .row { flex-wrap: wrap; gap: 6px; }
+  .legal-main dl { grid-template-columns: 1fr; gap: 0; }
+  .legal-main dd { margin-bottom: 10px; }
+}
+
+@media (max-width: 359px) {
+  .nb-tabs { grid-template-columns: repeat(2, 1fr); }
+  .nb-page { padding-right: 12px; }
+}
+
+/* Cinco pestañas en el pasaje: en móviles estrechos no caben con su letra normal */
+@media (max-width: 420px) {
+  .ticket-tabs { gap: 3px; }
+  .ticket-tab { min-width: 0; padding: 10px 2px 8px; font-size: 15px; letter-spacing: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .w:not(.on) { opacity: 1; }
+}
+
+/* Descuento de residente (pasaje y «Book now!») */
+.resident-field select { max-width: 100%; }
+.row .price-resident { margin-top: 4px; color: #0b6b3a; font-size: 18px; }
+.row:hover .price-resident { color: var(--yellow); }
+.resident-note[hidden] { display: none; }
+
+/* Antes de ir (antes-de-ir/) */
+.antes-indice { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 30px; }
+.antes-indice a { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 12px 4px; border: 3px solid var(--ink); background: #fff; font: 800 18px/1 var(--cond); letter-spacing: .03em; text-decoration: none; text-transform: uppercase; }
+.antes-indice a:hover { background: var(--ink); color: var(--paper); }
+.guia-main .antes-item { margin-top: 20px; padding: 16px 18px 18px; border: 3px solid var(--ink); background: #fff; box-shadow: 6px 6px 0 var(--ink); }
+.guia-main .antes-item h3 { margin-top: 0; }
+.antes-item > p { margin-top: 8px; }
+.antes-datos { display: grid; gap: 10px; margin-top: 14px; }
+.antes-datos div { display: grid; grid-template-columns: minmax(0, 11em) minmax(0, 1fr); gap: 4px 14px; padding-top: 10px; border-top: 2px solid rgba(20, 12, 28, .2); }
+.antes-datos dt { font: 800 17px/1.15 var(--cond); letter-spacing: .03em; text-transform: uppercase; }
+.antes-datos dd { margin: 0; }
+.antes-datos a { text-decoration-thickness: 2px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+@media (max-width: 560px) { .antes-datos div { grid-template-columns: minmax(0, 1fr); } }
+.guia-main .antes-tasa { margin-top: 20px; padding: 12px 16px; border: 3px solid var(--ink); background: var(--yellow); }
+.guia-main .antes-aviso { margin-top: 14px; padding: 12px 16px; border: 3px solid var(--ink); border-left-width: 12px; border-left-color: var(--red); background: #fff; }
+.guia-main .antes-mas { margin-top: 16px; font: 800 19px/1.3 var(--cond); letter-spacing: .03em; text-transform: uppercase; }
+.nb-before { margin-top: 22px; }
+.nb-before .stamp-btn { background: var(--yellow); font-size: 20px; line-height: 1.1; }
+
+/* ¿Dónde voy en…? (donde-ir/): formulario de casillas como el de ida/vuelta y una tarjeta por zona con sus colores */
+.guia-main.donde-main { max-width: 1120px; }
+.donde-main h1, .donde-main .guia-entrada { max-width: 760px; }
+.guia-nav .guia-book { color: var(--yellow); }
+.guia-nav .guia-book:hover { color: var(--pink); }
+.donde-form { display: grid; gap: 18px; margin-top: 30px; padding: 20px 22px 8px; border: 3px solid var(--ink); background: #fff; box-shadow: 6px 6px 0 var(--ink); }
+.donde-grupo { margin: 0; padding: 0; border: 0; }
+.donde-grupo legend { margin-bottom: 10px; font: 800 24px/1.1 var(--cond); letter-spacing: .03em; text-transform: uppercase; }
+.donde-grupo legend small { font: 400 16px/1.2 var(--body); letter-spacing: 0; text-transform: none; }
+.donde-meses span { min-width: 4.6em; text-align: center; }
+.donde-pie { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 20px; }
+.donde-pie .ticket-origin, .donde-pie .trip-type { margin-bottom: 12px; }
+.donde-orden[hidden] { display: none; }
+.donde-resumen { margin-top: 26px; font: 800 22px/1.2 var(--cond); letter-spacing: .02em; text-transform: uppercase; }
+.donde-lista { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 22px; margin-top: 18px; }
+.donde-zona { display: flex; flex-direction: column; gap: 10px; padding: 18px 18px 20px; border: 3px solid var(--ink); background: var(--bg); color: var(--fg); box-shadow: 6px 6px 0 var(--ink); }
+.guia-main .donde-zona h3 { margin: 0; font: 400 34px/1.05 var(--display); text-transform: none; }
+.donde-zona-destino { font: 800 16px/1 var(--cond); letter-spacing: .06em; text-transform: uppercase; }
+.donde-tiempo { font-size: 17px; line-height: 1.4; }
+.donde-sellos { display: flex; flex-wrap: wrap; gap: 6px; }
+.donde-sellos li { padding: 5px 8px 3px; border: 2px solid currentColor; font: 800 15px/1 var(--cond); letter-spacing: .04em; text-transform: uppercase; }
+.donde-sellos li:first-child { border-color: var(--ac); background: var(--ac); color: var(--on-ac); }
+.donde-fiesta { padding-left: 10px; border-left: 4px solid var(--ac); font-size: 16px; line-height: 1.4; }
+.donde-precio { font: 800 21px/1.15 var(--cond); letter-spacing: .02em; }
+.donde-acciones { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 6px; }
+.donde-acciones .stamp-btn { padding: 11px 14px; font-size: 19px; }
+.donde-acciones .donde-vuelos { background: var(--yellow); cursor: pointer; }
+.donde-mas-fila { margin-top: 26px; text-align: center; }
+.donde-mas-fila .stamp-btn { cursor: pointer; }
+.donde-mas-fila .stamp-btn[hidden] { display: none; }
+.donde-fuentes { max-width: 760px; }
+.guia-main .donde-fuentes ul { display: grid; gap: 8px; margin-top: 12px; padding-left: 1.2em; list-style: disc; font-size: 15px; }
+@media (max-width: 480px) {
+  .donde-form { padding: 16px 14px 6px; }
+  .donde-meses span { min-width: 0; padding: 12px 10px 10px; }
+}
+
+/* Portada: bloque «¿Aún no sabes cuándo ni dónde?» hacia ¿Dónde voy? y Antes de ir */
+.planea { position: relative; z-index: 2; padding: 10vh 4vw; background: var(--yellow); color: var(--ink); }
+.planea h2 { max-width: 16ch; font: 400 clamp(40px, 6vw, 76px)/1 var(--display); }
+.planea-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 24px; margin-top: 34px; }
+.planea-card { display: flex; flex-direction: column; gap: 10px; padding: 22px 22px 24px; border: 3px solid var(--ink); background: var(--paper); box-shadow: 7px 7px 0 var(--ink); text-decoration: none; transition: transform .15s, box-shadow .15s; }
+.planea-card:hover { transform: translate(-2px, -2px); box-shadow: 9px 9px 0 var(--ink); }
+.planea-card strong { font: 900 clamp(32px, 4vw, 46px)/1 var(--cond); text-transform: uppercase; }
+.planea-card span { font-size: 18px; line-height: 1.45; }
+.planea-card small { display: inline-flex; align-items: center; gap: 10px; margin-top: auto; padding-top: 6px; color: #c9300a; font: 800 20px/1 var(--cond); letter-spacing: .04em; text-transform: uppercase; }
+.planea-card small svg { width: 20px; height: 20px; }

@@ -1,0 +1,11 @@
+Fuentes de la web, descargadas de Google Fonts (subconjunto latino, woff2) el 2026-12-10.
+Todas tienen licencia SIL Open Font License 1.1 (https://openfontlicense.org), que permite servirlas desde aquí.
+
+- shrikhand.woff2: Shrikhand (Jonny Pinhorn)
+- big-shoulders-display.woff2: Big Shoulders Display, variable 100-900 (Patric King)
+- familjen-grotesk.woff2: Familjen Grotesk, variable 400-700 (Familjen STHLM)
+- gochi-hand.woff2: Gochi Hand (Huerta Tipográfica)
+- unbounded-marca.woff2: Unbounded 700, solo las letras U T F I C E del logo (NARRATIVE)
+
+Para cambiar o añadir una fuente: pide el CSS a fonts.googleapis.com con un navegador moderno,
+descarga el woff2 del bloque /* latin */ y añade su @font-face al principio de styles.css.
