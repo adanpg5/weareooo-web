@@ -1,0 +1,60 @@
+// Sitios del mapa de Segovia. Lo usa ../mapa.js; ver docs/mapa.md.
+// Cada sitio: id (único y estable: los votos se guardan con él), cat (ver, naturaleza, playa, comer),
+// nombre, lugar (municipio o zona), lat, lon, texto (qué es), nota (consejo práctico; opcional),
+// datos (precio, reserva, horario; opcional), reconoce (distinciones oficiales: UNESCO, Michelin, Repsol…; opcional),
+// fuente (dónde se ha comprobado) y gratis (true = se verá aunque algún día el mapa sea de pago; ver docs/mapa.md).
+// Revisado el 17 de diciembre de 2026. Coordenadas de OpenStreetMap y Overture Maps.
+(window.MAPAS ??= {})['segovia'] = {
+  nombre: 'Segovia',
+  revisado: 'December 2026',
+  centro: [-3.95, 41.15],
+  zoom: 9,
+  limites: [[-4.6, 40.7], [-3.2, 41.6]],
+  avisos: [],
+  sitios: [
+    // ── Qué ver ──
+    { id: 'acueducto', cat: 'ver', gratis: true, nombre: 'Aqueduct of Segovia', lugar: 'Segovia', lat: 40.9479, lon: -4.1180,
+      texto: 'A Roman aqueduct of mortarless stone crossing the Azoguejo square.',
+      reconoce: ['UNESCO World Heritage Site'],
+      fuente: 'https://www.turismocastillayleon.com/' },
+    { id: 'alcazar-segovia', cat: 'ver', gratis: true, nombre: 'Alcázar of Segovia', lugar: 'Segovia', lat: 40.9525, lon: -4.1325,
+      texto: 'A castle on the prow of the city, above the Eresma valley.',
+      datos: 'Paid entry.',
+      reconoce: ['UNESCO World Heritage Site'],
+      fuente: 'https://www.turismocastillayleon.com/' },
+    { id: 'catedral-segovia', cat: 'ver', nombre: 'Segovia Cathedral', lugar: 'Segovia', lat: 40.9502, lon: -4.1252,
+      texto: 'Spain’s last great Gothic cathedral, called the lady of cathedrals.',
+      reconoce: ['UNESCO World Heritage Site'],
+      fuente: 'https://www.turismocastillayleon.com/' },
+    { id: 'la-granja', cat: 'ver', nombre: 'Royal Palace of La Granja', lugar: 'Real Sitio de San Ildefonso', lat: 40.8984, lon: -4.0047,
+      texto: 'The Bourbons’ summer palace with gardens and fountains.',
+      datos: 'The fountains only run on certain days.',
+      fuente: 'https://www.turismocastillayleon.com/' },
+    { id: 'pedraza', cat: 'ver', gratis: true, nombre: 'Pedraza', lugar: 'Pedraza', lat: 41.1302, lon: -3.8115,
+      texto: 'A walled medieval town, famous for its candle nights in July.',
+      fuente: 'https://www.turismocastillayleon.com/' },
+    { id: 'sepulveda', cat: 'ver', nombre: 'Sepúlveda', lugar: 'Sepúlveda', lat: 41.2970, lon: -3.7457,
+      texto: 'A Romanesque town above the Duratón gorges.',
+      fuente: 'https://www.turismocastillayleon.com/' },
+    { id: 'coca', cat: 'ver', nombre: 'Coca Castle', lugar: 'Coca', lat: 41.2152, lon: -4.5253,
+      texto: 'A Mudéjar brick castle surrounded by a moat.',
+      fuente: 'https://www.turismocastillayleon.com/' },
+    { id: 'turegano', cat: 'ver', nombre: 'Turégano', lugar: 'Turégano', lat: 41.1565, lon: -4.0060,
+      texto: 'A village with a castle that has a church inside it.',
+      fuente: 'https://www.turismocastillayleon.com/' },
+    // ── Naturaleza ──
+    { id: 'duraton', cat: 'naturaleza', gratis: true, nombre: 'Duratón Gorges', lugar: 'Sepúlveda', lat: 41.3267, lon: -3.8733,
+      texto: 'A canyon with griffon vultures and the San Frutos hermitage on the cliff edge.',
+      reconoce: ['Natural park'],
+      fuente: 'https://www.turismocastillayleon.com/' },
+    { id: 'boca-asno', cat: 'naturaleza', nombre: 'Boca del Asno', lugar: 'Real Sitio de San Ildefonso', lat: 40.8448, lon: -4.0270,
+      texto: 'Pine woods and a river in the Valsaín valley, with trails.',
+      fuente: 'https://www.turismocastillayleon.com/' },
+    // ── Comer ──
+    { id: 'reina-xiv', cat: 'comer', nombre: 'Reina XIV', lugar: 'Real Sitio de San Ildefonso', lat: 40.9018, lon: -4.0073,
+      texto: 'Creative cooking next to La Granja palace.',
+      datos: 'Fine dining with a tasting menu: book well ahead.',
+      reconoce: ['1 Michelin star (2027 guide)'],
+      fuente: 'https://vinotendencias.com/2026/12/02/guia-michelin-2027-descubre-el-listado-completo-de-restaurantes-con-estrella-michelin-en-espana/' }
+  ]
+};

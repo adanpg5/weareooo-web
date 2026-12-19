@@ -1,0 +1,63 @@
+// Sitios del mapa de Zamora. Lo usa ../mapa.js; ver docs/mapa.md.
+// Cada sitio: id (único y estable: los votos se guardan con él), cat (ver, naturaleza, playa, comer),
+// nombre, lugar (municipio o zona), lat, lon, texto (qué es), nota (consejo práctico; opcional),
+// datos (precio, reserva, horario; opcional), reconoce (distinciones oficiales: UNESCO, Michelin, Repsol…; opcional),
+// fuente (dónde se ha comprobado) y gratis (true = se verá aunque algún día el mapa sea de pago; ver docs/mapa.md).
+// Revisado el 17 de diciembre de 2026. Coordenadas de OpenStreetMap y Overture Maps.
+(window.MAPAS ??= {})['zamora'] = {
+  nombre: 'Zamora',
+  revisado: 'December 2026',
+  centro: [-6.05, 41.75],
+  zoom: 8,
+  limites: [[-7.1, 41.0], [-5.25, 42.35]],
+  avisos: [],
+  sitios: [
+    // ── Qué ver ──
+    { id: 'catedral-zamora', cat: 'ver', gratis: true, nombre: 'Zamora Cathedral and castle', lugar: 'Zamora', lat: 41.4990, lon: -5.7542,
+      texto: 'A Romanesque cathedral with a scaled dome, beside the castle above the Duero.',
+      fuente: 'https://www.turismocastillayleon.com/' },
+    { id: 'toro', cat: 'ver', nombre: 'Toro Collegiate Church', lugar: 'Toro', lat: 41.5200, lon: -5.3945,
+      texto: 'A Romanesque collegiate church with a painted portico, in wine country.',
+      fuente: 'https://www.turismocastillayleon.com/' },
+    { id: 'san-pedro-nave', cat: 'ver', nombre: 'San Pedro de la Nave', lugar: 'El Campillo', lat: 41.5833, lon: -5.9641,
+      texto: 'A Visigothic church moved stone by stone when a reservoir was built.',
+      fuente: 'https://www.turismocastillayleon.com/' },
+    { id: 'puebla-sanabria', cat: 'ver', gratis: true, nombre: 'Puebla de Sanabria', lugar: 'Puebla de Sanabria', lat: 42.0535, lon: -6.6350,
+      texto: 'A town with a castle on a hilltop.',
+      fuente: 'https://www.turismocastillayleon.com/' },
+    { id: 'fermoselle', cat: 'ver', nombre: 'Fermoselle', lugar: 'Fermoselle', lat: 41.3175, lon: -6.3955,
+      texto: 'A village of cellars dug into the rock, in the Arribes.',
+      fuente: 'https://www.turismocastillayleon.com/' },
+    // ── Naturaleza ──
+    { id: 'sanabria', cat: 'naturaleza', gratis: true, nombre: 'Lake Sanabria', lugar: 'Galende', lat: 42.1228, lon: -6.7185,
+      texto: 'The largest glacial lake in the Iberian Peninsula, with freshwater beaches.',
+      reconoce: ['Natural park'],
+      fuente: 'https://www.turismocastillayleon.com/' },
+    { id: 'castaneda', cat: 'naturaleza', nombre: 'San Martín de Castañeda', lugar: 'Galende', lat: 42.1352, lon: -6.7204,
+      texto: 'A monastery and viewpoint above Lake Sanabria.',
+      reconoce: ['Natural park'],
+      fuente: 'https://www.turismocastillayleon.com/' },
+    { id: 'villafafila', cat: 'naturaleza', nombre: 'Villafáfila lagoons', lugar: 'Villafáfila', lat: 41.8450, lon: -5.6100,
+      texto: 'Salt lagoons with thousands of geese in winter, and great bustards.',
+      fuente: 'https://www.turismocastillayleon.com/' },
+    // ── Comer ──
+    { id: 'el-ermitano', cat: 'comer', nombre: 'El Ermitaño', lugar: 'Benavente', lat: 42.0059, lon: -5.6566,
+      texto: 'Creative cooking in a country house.',
+      datos: 'Fine dining with a tasting menu: book well ahead.',
+      reconoce: ['1 Michelin star (2027 guide)'],
+      fuente: 'https://vinotendencias.com/2026/12/02/guia-michelin-2027-descubre-el-listado-completo-de-restaurantes-con-estrella-michelin-en-espana/' },
+    { id: 'lera', cat: 'comer', nombre: 'Lera', lugar: 'Castroverde de Campos', lat: 41.9676, lon: -5.3138,
+      texto: 'Regional cooking in Castroverde de Campos.',
+      datos: 'Fine dining with a tasting menu: book well ahead.',
+      reconoce: ['1 Michelin star (2027 guide)'],
+      fuente: 'https://guide.michelin.com/es/es/castilla-y-leon/castroverde-de-campos/restaurante/lera' },
+    { id: 'brigecio', cat: 'comer', nombre: 'Brigecio', lugar: 'Morales de Rey', lat: 42.0666, lon: -5.7846,
+      texto: 'Traditional cooking at a good price in Morales de Rey.',
+      reconoce: ['Michelin Bib Gourmand (2027 guide)'],
+      fuente: 'https://guide.michelin.com/es/es/castilla-y-leon/morales-de-rey/restaurante/brigecio' },
+    { id: 'la-trebede', cat: 'comer', nombre: 'La Trébede', lugar: 'Pobladura del Valle', lat: 42.0998, lon: -5.7392,
+      texto: 'Traditional cooking at a good price in Pobladura del Valle.',
+      reconoce: ['Michelin Bib Gourmand (2027 guide)'],
+      fuente: 'https://guide.michelin.com/es/es/castilla-y-leon/pobladura-del-valle_1435243/restaurante/la-trebede' }
+  ]
+};

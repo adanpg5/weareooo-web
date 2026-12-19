@@ -1,0 +1,61 @@
+// Sitios del mapa de La Graciosa. Lo usa ../mapa.js; ver docs/mapa.md.
+// Cada sitio: id (único y estable: los votos se guardan con él), cat (ver, naturaleza, playa, comer),
+// nombre, lugar (municipio o zona), lat, lon, texto (qué es), nota (consejo práctico; opcional),
+// datos (precio, reserva, horario; opcional), reconoce (distinciones oficiales: UNESCO, Michelin, Repsol…; opcional),
+// fuente (dónde se ha comprobado) y gratis (true = se verá aunque algún día el mapa sea de pago; ver docs/mapa.md).
+// Revisado el 17 de diciembre de 2026. Coordenadas de OpenStreetMap y Overture Maps.
+(window.MAPAS ??= {})['la-graciosa'] = {
+  nombre: 'La Graciosa',
+  revisado: 'December 2026',
+  centro: [-13.505, 29.25],
+  zoom: 12,
+  limites: [[-13.66, 29.15], [-13.38, 29.36]],
+  avisos: ['La Graciosa has no paved roads and no rental cars: get around on foot, by bike or by 4x4 taxi. Boats leave from Órzola (Lanzarote).'],
+  sitios: [
+    // ── Qué ver ──
+    { id: 'caleta-de-sebo', cat: 'ver', gratis: true, nombre: 'Caleta de Sebo', lugar: 'La Graciosa', lat: 29.2300, lon: -13.5023,
+      texto: 'The island\'s village: sand streets, white houses with blue doors and the harbour where the boats arrive.',
+      nota: 'This is where you rent bikes and find the 4x4 taxis.',
+      datos: 'Boats from Órzola in about 25 minutes, several sailings a day.',
+      reconoce: ['Marine reserve', 'Biosphere Reserve', 'UNESCO Global Geopark'],
+      fuente: 'https://www.turismolanzarote.com/' },
+    { id: 'pedro-barba', cat: 'ver', gratis: true, nombre: 'Pedro Barba', lugar: 'La Graciosa', lat: 29.2614, lon: -13.4806,
+      texto: 'The island\'s other hamlet, almost empty outside summer, in a cove facing Lanzarote.',
+      fuente: 'https://www.turismolanzarote.com/' },
+    // ── Naturaleza ──
+    { id: 'montana-bermeja', cat: 'naturaleza', nombre: 'Montaña Bermeja', lugar: 'La Graciosa', lat: 29.2768, lon: -13.5108,
+      texto: 'A red volcano behind Las Conchas beach, with views of Alegranza and Montaña Clara from the top.',
+      reconoce: ['UNESCO Global Geopark'],
+      fuente: 'https://www.turismolanzarote.com/' },
+    { id: 'montana-amarilla', cat: 'naturaleza', gratis: true, nombre: 'Montaña Amarilla', lugar: 'La Graciosa', lat: 29.2228, lon: -13.5383,
+      texto: 'A volcano of yellow and ochre layers by the sea, in the south-west. La Cocina beach lies at its foot.',
+      reconoce: ['UNESCO Global Geopark'],
+      fuente: 'https://www.turismolanzarote.com/' },
+    { id: 'agujas', cat: 'naturaleza', nombre: 'Las Agujas', lugar: 'La Graciosa', lat: 29.2524, lon: -13.5034,
+      texto: 'The volcanoes in the middle of the island. From Agujas Grandes you can see all of La Graciosa and the Famara cliffs.',
+      fuente: 'https://www.turismolanzarote.com/' },
+    { id: 'montana-del-mojon', cat: 'naturaleza', nombre: 'Montaña del Mojón', lugar: 'La Graciosa', lat: 29.2433, lon: -13.5182,
+      texto: 'A volcano halfway along the track between Caleta de Sebo and Las Conchas.',
+      fuente: 'https://www.turismolanzarote.com/' },
+    // ── Playas y charcos ──
+    { id: 'playa-de-las-conchas', cat: 'playa', gratis: true, nombre: 'Las Conchas Beach', lugar: 'La Graciosa', lat: 29.2766, lon: -13.5155,
+      texto: 'One of the most beautiful beaches in the Canaries: white sand and turquoise water facing Montaña Clara.',
+      nota: 'Very dangerous currents: don\'t swim beyond the shoreline. No facilities or shade.',
+      reconoce: ['Marine reserve'],
+      fuente: 'https://www.turismolanzarote.com/' },
+    { id: 'playa-francesa', cat: 'playa', gratis: true, nombre: 'Playa Francesa', lugar: 'La Graciosa', lat: 29.2207, lon: -13.5281,
+      texto: 'A golden beach with very calm water facing the Famara cliffs, half an hour\'s walk from the village.',
+      reconoce: ['Marine reserve'],
+      fuente: 'https://www.turismolanzarote.com/' },
+    { id: 'playa-del-salado', cat: 'playa', nombre: 'El Salado Beach', lugar: 'La Graciosa', lat: 29.2263, lon: -13.5122,
+      texto: 'A long beach next to Caleta de Sebo, the easiest one to reach on foot.',
+      fuente: 'https://www.turismolanzarote.com/' },
+    { id: 'playa-de-la-lambra', cat: 'playa', nombre: 'La Lambra Beach', lugar: 'La Graciosa', lat: 29.2781, lon: -13.4904,
+      texto: 'A lonely northern beach in a sandy bay between volcanoes.',
+      nota: 'Currents: take care when swimming.',
+      fuente: 'https://www.turismolanzarote.com/' },
+    { id: 'baja-del-ganado', cat: 'playa', nombre: 'Baja del Ganado Beach', lugar: 'La Graciosa', lat: 29.2635, lon: -13.5215,
+      texto: 'Sand and rock coves on the west coast, on the way to Las Conchas.',
+      fuente: 'https://www.turismolanzarote.com/' }
+  ]
+};

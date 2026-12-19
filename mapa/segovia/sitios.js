@@ -1,0 +1,60 @@
+// Sitios del mapa de Segovia. Lo usa ../mapa.js; ver docs/mapa.md.
+// Cada sitio: id (único y estable: los votos se guardan con él), cat (ver, naturaleza, playa, comer),
+// nombre, lugar (municipio o zona), lat, lon, texto (qué es), nota (consejo práctico; opcional),
+// datos (precio, reserva, horario; opcional), reconoce (distinciones oficiales: UNESCO, Michelin, Repsol…; opcional),
+// fuente (dónde se ha comprobado) y gratis (true = se verá aunque algún día el mapa sea de pago; ver docs/mapa.md).
+// Revisado el 17 de diciembre de 2026. Coordenadas de OpenStreetMap y Overture Maps.
+(window.MAPAS ??= {})['segovia'] = {
+  nombre: 'Segovia',
+  revisado: 'diciembre de 2026',
+  centro: [-3.95, 41.15],
+  zoom: 9,
+  limites: [[-4.6, 40.7], [-3.2, 41.6]],
+  avisos: [],
+  sitios: [
+    // ── Qué ver ──
+    { id: 'acueducto', cat: 'ver', gratis: true, nombre: 'Acueducto de Segovia', lugar: 'Segovia', lat: 40.9479, lon: -4.1180,
+      texto: 'Acueducto romano de piedra sin argamasa que cruza la plaza del Azoguejo.',
+      reconoce: ['Patrimonio Mundial de la UNESCO'],
+      fuente: 'https://www.turismocastillayleon.com/' },
+    { id: 'alcazar-segovia', cat: 'ver', gratis: true, nombre: 'Alcázar de Segovia', lugar: 'Segovia', lat: 40.9525, lon: -4.1325,
+      texto: 'Castillo en la proa de la ciudad, sobre el valle del Eresma.',
+      datos: 'Entrada de pago.',
+      reconoce: ['Patrimonio Mundial de la UNESCO'],
+      fuente: 'https://www.turismocastillayleon.com/' },
+    { id: 'catedral-segovia', cat: 'ver', nombre: 'Catedral de Segovia', lugar: 'Segovia', lat: 40.9502, lon: -4.1252,
+      texto: 'La última gran catedral gótica de España, llamada la dama de las catedrales.',
+      reconoce: ['Patrimonio Mundial de la UNESCO'],
+      fuente: 'https://www.turismocastillayleon.com/' },
+    { id: 'la-granja', cat: 'ver', nombre: 'Palacio Real de La Granja', lugar: 'Real Sitio de San Ildefonso', lat: 40.8984, lon: -4.0047,
+      texto: 'Palacio de verano de los Borbones con jardines y fuentes.',
+      datos: 'Las fuentes funcionan solo algunos días.',
+      fuente: 'https://www.turismocastillayleon.com/' },
+    { id: 'pedraza', cat: 'ver', gratis: true, nombre: 'Pedraza', lugar: 'Pedraza', lat: 41.1302, lon: -3.8115,
+      texto: 'Villa amurallada medieval, famosa por la noche de las velas en julio.',
+      fuente: 'https://www.turismocastillayleon.com/' },
+    { id: 'sepulveda', cat: 'ver', nombre: 'Sepúlveda', lugar: 'Sepúlveda', lat: 41.2970, lon: -3.7457,
+      texto: 'Villa románica en lo alto de las hoces del Duratón.',
+      fuente: 'https://www.turismocastillayleon.com/' },
+    { id: 'coca', cat: 'ver', nombre: 'Castillo de Coca', lugar: 'Coca', lat: 41.2152, lon: -4.5253,
+      texto: 'Castillo mudéjar de ladrillo rodeado de un foso.',
+      fuente: 'https://www.turismocastillayleon.com/' },
+    { id: 'turegano', cat: 'ver', nombre: 'Turégano', lugar: 'Turégano', lat: 41.1565, lon: -4.0060,
+      texto: 'Pueblo con un castillo que encierra una iglesia en su interior.',
+      fuente: 'https://www.turismocastillayleon.com/' },
+    // ── Naturaleza ──
+    { id: 'duraton', cat: 'naturaleza', gratis: true, nombre: 'Hoces del Duratón', lugar: 'Sepúlveda', lat: 41.3267, lon: -3.8733,
+      texto: 'Cañón con buitres leonados y la ermita de San Frutos al borde del cortado.',
+      reconoce: ['Parque natural'],
+      fuente: 'https://www.turismocastillayleon.com/' },
+    { id: 'boca-asno', cat: 'naturaleza', nombre: 'Boca del Asno', lugar: 'Real Sitio de San Ildefonso', lat: 40.8448, lon: -4.0270,
+      texto: 'Pinares y río en el valle de Valsaín, con senderos.',
+      fuente: 'https://www.turismocastillayleon.com/' },
+    // ── Comer ──
+    { id: 'reina-xiv', cat: 'comer', nombre: 'Reina XIV', lugar: 'Real Sitio de San Ildefonso', lat: 40.9018, lon: -4.0073,
+      texto: 'Cocina de autor junto al palacio de La Granja.',
+      datos: 'Alta cocina con menú degustación: reserva con antelación.',
+      reconoce: ['1 estrella Michelin (guía 2027)'],
+      fuente: 'https://vinotendencias.com/2026/12/02/guia-michelin-2027-descubre-el-listado-completo-de-restaurantes-con-estrella-michelin-en-espana/' }
+  ]
+};

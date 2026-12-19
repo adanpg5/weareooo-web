@@ -1,0 +1,62 @@
+// Sitios del mapa de Ciudad Real. Lo usa ../mapa.js; ver docs/mapa.md.
+// Cada sitio: id (único y estable: los votos se guardan con él), cat (ver, naturaleza, playa, comer),
+// nombre, lugar (municipio o zona), lat, lon, texto (qué es), nota (consejo práctico; opcional),
+// datos (precio, reserva, horario; opcional), reconoce (distinciones oficiales: UNESCO, Michelin, Repsol…; opcional),
+// fuente (dónde se ha comprobado) y gratis (true = se verá aunque algún día el mapa sea de pago; ver docs/mapa.md).
+// Revisado el 17 de diciembre de 2026. Coordenadas de OpenStreetMap y Overture Maps.
+(window.MAPAS ??= {})['ciudadreal'] = {
+  nombre: 'Ciudad Real',
+  revisado: 'diciembre de 2026',
+  centro: [-3.75, 38.95],
+  zoom: 8,
+  limites: [[-5.1, 38.33], [-2.75, 39.6]],
+  avisos: [],
+  sitios: [
+    // ── Qué ver ──
+    { id: 'almagro', cat: 'ver', gratis: true, nombre: 'Corral de Comedias de Almagro', lugar: 'Almagro', lat: 38.8885, lon: -3.7120,
+      texto: 'Teatro del siglo XVII que sigue en uso, en una plaza Mayor de galerías verdes.',
+      fuente: 'https://www.turismocastillalamancha.es/' },
+    { id: 'criptana', cat: 'ver', gratis: true, nombre: 'Molinos de Campo de Criptana', lugar: 'Campo de Criptana', lat: 39.4098, lon: -3.1219,
+      texto: 'Sierra de molinos sobre el pueblo, los «gigantes» del Quijote.',
+      fuente: 'https://www.turismocastillalamancha.es/' },
+    { id: 'infantes', cat: 'ver', nombre: 'Villanueva de los Infantes', lugar: 'Villanueva de los Infantes', lat: 38.7375, lon: -3.0130,
+      texto: 'Villa de casas blasonadas donde murió Quevedo.',
+      fuente: 'https://www.turismocastillalamancha.es/' },
+    { id: 'calatrava', cat: 'ver', nombre: 'Calatrava la Nueva', lugar: 'Aldea del Rey', lat: 38.6668, lon: -3.8441,
+      texto: 'Castillo-convento de la Orden de Calatrava en lo alto de un cerro.',
+      fuente: 'https://www.turismocastillalamancha.es/' },
+    // ── Naturaleza ──
+    { id: 'daimiel', cat: 'naturaleza', gratis: true, nombre: 'Tablas de Daimiel', lugar: 'Daimiel', lat: 39.1500, lon: -3.7090,
+      texto: 'Humedal con pasarelas entre carrizos, lleno de aves.',
+      reconoce: ['Parque Nacional', 'Reserva de la Biosfera'],
+      fuente: 'https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/tablas-daimiel.html' },
+    { id: 'cabaneros', cat: 'naturaleza', gratis: true, nombre: 'Cabañeros', lugar: 'Horcajo de los Montes', lat: 39.4310, lon: -4.4642,
+      texto: 'Monte mediterráneo y raña con ciervos; en septiembre, la berrea.',
+      reconoce: ['Parque Nacional'],
+      fuente: 'https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/cabaneros.html' },
+    { id: 'ruidera', cat: 'naturaleza', gratis: true, nombre: 'Lagunas de Ruidera', lugar: 'Ruidera', lat: 38.9666, lon: -2.8971,
+      texto: 'Cadena de lagunas turquesa unidas por cascadas.',
+      reconoce: ['Parque natural'],
+      fuente: 'https://www.turismocastillalamancha.es/' },
+    // ── Comer ──
+    { id: 'coto-quevedo', cat: 'comer', nombre: 'Coto de Quevedo Evolución', lugar: 'Torre de Juan Abad', lat: 38.5796, lon: -3.0487,
+      texto: 'Cocina de caza y campo en una finca.',
+      datos: 'Alta cocina con menú degustación: reserva con antelación.',
+      reconoce: ['1 estrella Michelin (guía 2027)'],
+      fuente: 'https://vinotendencias.com/2026/12/02/guia-michelin-2027-descubre-el-listado-completo-de-restaurantes-con-estrella-michelin-en-espana/' },
+    { id: 'epilogo', cat: 'comer', nombre: 'Epílogo', lugar: 'Tomelloso', lat: 39.1490, lon: -3.0269,
+      texto: 'Cocina de autor en Tomelloso.',
+      datos: 'Alta cocina con menú degustación: reserva con antelación.',
+      reconoce: ['1 estrella Michelin (guía 2027)'],
+      fuente: 'https://vinotendencias.com/2026/12/02/guia-michelin-2027-descubre-el-listado-completo-de-restaurantes-con-estrella-michelin-en-espana/' },
+    { id: 'retama', cat: 'comer', nombre: 'Retama', lugar: 'Torrenueva', lat: 38.6664, lon: -3.3096,
+      texto: 'Cocina moderna en Torrenueva.',
+      datos: 'Alta cocina con menú degustación: reserva con antelación.',
+      reconoce: ['1 estrella Michelin (guía 2027)'],
+      fuente: 'https://guide.michelin.com/es/es/castilla-la-mancha/torrenueva/restaurante/retama' },
+    { id: 'meson-octavio', cat: 'comer', nombre: 'Mesón Octavio', lugar: 'Ciudad Real', lat: 38.9972, lon: -3.9263,
+      texto: 'Cocina tradicional con buena relación calidad-precio en Ciudad Real.',
+      reconoce: ['Bib Gourmand Michelin (guía 2027)'],
+      fuente: 'https://guide.michelin.com/es/es/castilla-la-mancha/ciudad-real/restaurante/meson-octavio' }
+  ]
+};

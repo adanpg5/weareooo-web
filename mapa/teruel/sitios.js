@@ -1,0 +1,63 @@
+// Sitios del mapa de Teruel. Lo usa ../mapa.js; ver docs/mapa.md.
+// Cada sitio: id (único y estable: los votos se guardan con él), cat (ver, naturaleza, playa, comer),
+// nombre, lugar (municipio o zona), lat, lon, texto (qué es), nota (consejo práctico; opcional),
+// datos (precio, reserva, horario; opcional), reconoce (distinciones oficiales: UNESCO, Michelin, Repsol…; opcional),
+// fuente (dónde se ha comprobado) y gratis (true = se verá aunque algún día el mapa sea de pago; ver docs/mapa.md).
+// Revisado el 17 de diciembre de 2026. Coordenadas de OpenStreetMap y Overture Maps.
+(window.MAPAS ??= {})['teruel'] = {
+  nombre: 'Teruel',
+  revisado: 'diciembre de 2026',
+  centro: [-0.9, 40.55],
+  zoom: 8,
+  limites: [[-1.85, 39.8], [0.32, 41.28]],
+  avisos: ['En invierno las carreteras de la sierra pueden helar: mira su estado antes de salir.'],
+  sitios: [
+    // ── Qué ver ──
+    { id: 'torres-mudejares', cat: 'ver', gratis: true, nombre: 'Torres mudéjares de Teruel', lugar: 'Teruel', lat: 40.3437, lon: -1.1080,
+      texto: 'Torres de ladrillo y cerámica verde y blanca, como las de El Salvador y San Martín.',
+      reconoce: ['Patrimonio Mundial de la UNESCO'],
+      fuente: 'https://whc.unesco.org/es/list/378/' },
+    { id: 'amantes', cat: 'ver', nombre: 'Mausoleo de los Amantes', lugar: 'Teruel', lat: 40.3424, lon: -1.1063,
+      texto: 'Las tumbas de los Amantes de Teruel, la leyenda de amor de la ciudad.',
+      datos: 'Visita de pago.',
+      fuente: 'https://www.turismodearagon.com/' },
+    { id: 'dinopolis', cat: 'ver', nombre: 'Dinópolis', lugar: 'Teruel', lat: 40.3326, lon: -1.0810,
+      texto: 'Parque y museo de dinosaurios con fósiles hallados en la provincia.',
+      datos: 'Entrada de pago.',
+      fuente: 'https://www.turismodearagon.com/' },
+    { id: 'albarracin', cat: 'ver', gratis: true, nombre: 'Albarracín', lugar: 'Albarracín', lat: 40.4080, lon: -1.4430,
+      texto: 'Casas de yeso rojizo y murallas sobre el río Guadalaviar.',
+      reconoce: ['Bien de Interés Cultural'],
+      fuente: 'https://www.turismodearagon.com/' },
+    { id: 'mirambel', cat: 'ver', nombre: 'Mirambel', lugar: 'Mirambel', lat: 40.5870, lon: -0.3430,
+      texto: 'Pueblo amurallado del Maestrazgo con celosías en las ventanas.',
+      fuente: 'https://www.turismodearagon.com/' },
+    { id: 'valderrobres', cat: 'ver', nombre: 'Valderrobres', lugar: 'Valderrobres', lat: 40.8723, lon: 0.1550,
+      texto: 'Puente medieval, castillo e iglesia góticos en el Matarraña.',
+      reconoce: ['Bien de Interés Cultural'],
+      fuente: 'https://www.turismodearagon.com/' },
+    // ── Naturaleza ──
+    { id: 'rodeno', cat: 'naturaleza', gratis: true, nombre: 'Pinares de Rodeno', lugar: 'Albarracín', lat: 40.3340, lon: -1.3462,
+      texto: 'Bosque de rocas rojas con abrigos de pinturas rupestres.',
+      reconoce: ['Patrimonio Mundial: Arte rupestre del arco mediterráneo'],
+      fuente: 'https://www.turismodearagon.com/' },
+    // ── Comer ──
+    { id: 'el-batan', cat: 'comer', nombre: 'Hospedería El Batán', lugar: 'Tramacastilla', lat: 40.4266, lon: -1.5605,
+      texto: 'Cocina de la sierra de Albarracín en una antigua fábrica junto al río.',
+      datos: 'Alta cocina con menú degustación: reserva con antelación.',
+      reconoce: ['1 estrella Michelin (guía 2027)'],
+      fuente: 'https://vinotendencias.com/2026/12/02/guia-michelin-2027-descubre-el-listado-completo-de-restaurantes-con-estrella-michelin-en-espana/' },
+    { id: 'el-rinconcico', cat: 'comer', nombre: 'El Rinconcico', lugar: 'Mora de Rubielos', lat: 40.2505, lon: -0.7544,
+      texto: 'Cocina tradicional con buena relación calidad-precio en Mora de Rubielos.',
+      reconoce: ['Bib Gourmand Michelin (guía 2027)'],
+      fuente: 'https://guide.michelin.com/es/es/aragon/mora-de-rubielos/restaurante/el-rinconcico' },
+    { id: 'existe', cat: 'comer', nombre: 'Existe', lugar: 'Puertomingalvo', lat: 40.3192, lon: -0.4886,
+      texto: 'Cocina tradicional con buena relación calidad-precio en Puertomingalvo.',
+      reconoce: ['Bib Gourmand Michelin (guía 2027)'],
+      fuente: 'https://guide.michelin.com/es/es/aragon/puertomingalvo_1385584/restaurante/existe-1210540' },
+    { id: 'fonda-alcala', cat: 'comer', nombre: 'Fonda Alcalá', lugar: 'Calaceite', lat: 41.0159, lon: 0.1891,
+      texto: 'Cocina tradicional con buena relación calidad-precio en Calaceite.',
+      reconoce: ['Bib Gourmand Michelin (guía 2027)'],
+      fuente: 'https://guide.michelin.com/es/es/aragon/calaceite/restaurante/fonda-alcala' }
+  ]
+};

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#140c1c" />
+    <meta name="description" content="Guarda en los mapas los sitios que quieres ver y te los ordenamos por días y cercanía, con la ruta de cada día. Sin cuentas y con enlace para compartir." />
+    <title>Mi viaje: tus sitios ordenados por días · Out of office</title>
+    <link rel="canonical" href="https://outofoffice.fly/mi-viaje/" />
+    <link rel="alternate" hreflang="es" href="https://outofoffice.fly/mi-viaje/" />
+    <link rel="alternate" hreflang="en" href="https://outofoffice.fly/en/mi-viaje/" />
+    <link rel="alternate" hreflang="x-default" href="https://outofoffice.fly/mi-viaje/" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Out of office" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:title" content="Mi viaje: tus sitios ordenados por días" />
+    <meta property="og:url" content="https://outofoffice.fly/mi-viaje/" />
+    <meta property="og:description" content="Guarda en los mapas los sitios que quieres ver y te los ordenamos por días y cercanía, con la ruta de cada día. Sin cuentas y con enlace para compartir." />
+    <meta property="og:image" content="https://outofoffice.fly/compartir.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Marca Out Of Office sobre un sol poniente y el mar" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mi viaje: tus sitios ordenados por días" />
+    <meta name="twitter:description" content="Guarda en los mapas los sitios que quieres ver y te los ordenamos por días y cercanía, con la ruta de cada día. Sin cuentas y con enlace para compartir." />
+    <meta name="twitter:image" content="https://outofoffice.fly/compartir.png" />
+    <meta name="twitter:image:alt" content="Marca Out Of Office sobre un sol poniente y el mar" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://outofoffice.fly/mi-viaje/#pagina",
+            "name": "Mi viaje: tus sitios ordenados por días",
+            "description": "Guarda en los mapas los sitios que quieres ver y te los ordenamos por días y cercanía, con la ruta de cada día. Sin cuentas y con enlace para compartir.",
+            "inLanguage": "es",
+            "url": "https://outofoffice.fly/mi-viaje/",
+            "isPartOf": { "@id": "https://outofoffice.fly/#web" },
+            "breadcrumb": {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "España", "item": "https://outofoffice.fly/" },
+                { "@type": "ListItem", "position": 2, "name": "Mapas", "item": "https://outofoffice.fly/mapa/" },
+                { "@type": "ListItem", "position": 3, "name": "Mi viaje", "item": "https://outofoffice.fly/mi-viaje/" }
+              ]
+            }
+          }
+        ]
+      }
+    </script>
+    <link rel="preload" href="../fonts/big-shoulders-display.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../mapa/maplibre/maplibre-gl.css" />
+    <link rel="stylesheet" href="../styles.css?v=1fc9455" />
+    <script src="../mapa/maplibre/maplibre-gl.js" defer></script>
+    <script src="../mapa/mapa.js?v=1fc9455" defer></script>
+    <script src="viaje.js?v=1fc9455" defer></script>
+  </head>
+  <body class="guia mapa-pagina">
+    <a class="skip" href="#viaje">Saltar al contenido</a>
+    <header class="guia-head">
+      <a class="guia-marca" href="../" aria-label="weare.ooo, ir a la portada"><svg viewBox="2 106 442 66" aria-hidden="true"><defs><clipPath id="guia-franjas"><rect x="0" y="100" width="450" height="40.00" /><rect x="0" y="141.1" width="450" height="5.20" /><rect x="0" y="148.25" width="450" height="4.35" /><rect x="0" y="155.4" width="450" height="3.50" /><rect x="0" y="162.55" width="450" height="2.65" /><rect x="0" y="169.7" width="450" height="10.30" /></clipPath></defs><text x="6" y="168">weare</text><circle cx="258.7" cy="138" r="9" /><g class="guia-marca-o" clip-path="url(#guia-franjas)"><path fill-rule="evenodd" d="M275.9 138a29.5 29.5 0 1 0 59 0a29.5 29.5 0 1 0 -59 0zM286.9 138a18.5 18.5 0 1 0 37 0a18.5 18.5 0 1 0 -37 0zM328.3 138a29.5 29.5 0 1 0 59 0a29.5 29.5 0 1 0 -59 0zM339.3 138a18.5 18.5 0 1 0 37 0a18.5 18.5 0 1 0 -37 0zM380.7 138a29.5 29.5 0 1 0 59 0a29.5 29.5 0 1 0 -59 0zM391.7 138a18.5 18.5 0 1 0 37 0a18.5 18.5 0 1 0 -37 0z" /></g></svg></a>
+      <nav class="guia-nav" aria-label="Navegación principal">
+        <a href="../#espana">Toda España</a>
+        <a href="../guias/">Guías</a>
+        <a href="../mapa/">Mapas</a>
+        <a href="./" aria-current="page">Mi viaje</a>
+        <a class="nav-idioma" href="../en/mi-viaje/" hreflang="en" lang="en" aria-label="EN, read in English">EN</a>
+      </nav>
+    </header>
+
+    <main class="mapa viaje" id="viaje" data-viaje>
+      <div class="mapa-cabecera">
+        <h1>Mi viaje <em>tus sitios, ordenados por días</em></h1>
+        <p class="mapa-entrada">Los sitios que guardas en los mapas, repartidos por días y por cercanía para no dar vueltas. Puedes cambiar el número de días, mover sitios de un día a otro y compartir el viaje con un enlace. Se guarda solo en este navegador, sin cuentas.</p>
+        <div class="viaje-compartido" data-viaje-compartido role="region" aria-label="Viaje compartido" hidden></div>
+        <form class="viaje-ajustes" data-viaje-ajustes hidden>
+          <label>Días <select name="dias" data-viaje-dias></select></label>
+          <label>Empiezo el <input type="date" name="inicio" data-viaje-inicio /></label>
+          <button type="button" class="mapa-boton" data-viaje-reordenar>Reordenar</button>
+          <button type="button" class="mapa-boton mapa-boton--principal" data-viaje-compartir>Compartir el viaje</button>
+          <a class="mapa-boton" href="../presupuesto/" data-viaje-presupuesto>¿Cuánto cuesta?</a>
+          <p class="viaje-estado" data-viaje-estado role="status"></p>
+        </form>
+      </div>
+
+      <div class="viaje-vacio" data-viaje-vacio hidden>
+        <h2>Aún no has guardado ningún sitio</h2>
+        <p>Abre el mapa de la isla o la provincia a la que vas, pulsa un sitio y dale a <b>♡ Guardar</b>. Vuelve aquí y lo verás en tu viaje, ordenado por días y por cercanía.</p>
+        <p class="viaje-vacio-botones"><a class="mapa-boton mapa-boton--principal" href="../mapa/">Ir a los mapas</a> <button type="button" class="mapa-boton" data-viaje-anadir>+ Añadir un sitio tuyo</button></p>
+        <p>¿Vas a algún sitio que no está en nuestros mapas, como tu alojamiento o la casa de unos amigos? Añádelo tú y entrará en el reparto por días.</p>
+      </div>
+
+      <div class="mapa-cuerpo" data-viaje-cuerpo hidden>
+        <div class="mapa-lienzo" data-mapa-lienzo role="region" aria-label="Mapa con los sitios de tu viaje, numerados por día"></div>
+        <section class="mapa-lado" aria-labelledby="viaje-dias-titulo">
+          <div class="mapa-lado-cabeza">
+            <h2 id="viaje-dias-titulo">Día a día <span data-viaje-cuenta></span></h2>
+            <button type="button" class="mapa-boton mapa-boton--proponer" data-viaje-anadir>+ Añadir un sitio tuyo</button>
+          </div>
+          <div class="viaje-dias" data-viaje-lista></div>
+          <p class="viaje-nota">Los sitios tuyos (★) solo se guardan en este navegador y en los enlaces que compartas; no los vemos ni salen en los mapas. Si crees que alguno debería estar, propónlo desde el mapa de su zona.</p>
+          <p class="viaje-nota">Kilómetros en línea recta entre paradas: por carretera serán algo más. Para el horario y el tráfico, abre la ruta de cada día en Google Maps.</p>
+        </section>
+
+        <section class="mapa-proponer viaje-panel" data-viaje-panel aria-labelledby="viaje-panel-titulo" hidden>
+          <button type="button" class="mapa-cerrar" data-viaje-cerrar-panel aria-label="Cerrar">×</button>
+          <h2 id="viaje-panel-titulo">Añade un sitio tuyo</h2>
+          <form novalidate>
+            <div class="viaje-buscar">
+              <label>Buscar <input name="buscar" type="search" maxlength="120" autocomplete="off" placeholder="Un pueblo, una playa, tu hotel…" /></label>
+              <button type="button" class="mapa-boton" data-viaje-buscar>Buscar</button>
+            </div>
+            <ul class="viaje-resultados" data-viaje-resultados></ul>
+            <p class="mapa-proponer-ubicacion" data-viaje-ubicacion role="status">Busca el sitio o toca el mapa donde está.</p>
+            <input type="hidden" name="lat" />
+            <input type="hidden" name="lon" />
+            <label>Nombre <input name="nombre" required maxlength="80" autocomplete="off" /></label>
+            <label>Una nota (opcional) <input name="nota" maxlength="200" autocomplete="off" placeholder="Alojamiento, reserva a las 14:00…" /></label>
+            <button type="submit" class="mapa-boton mapa-boton--principal">Añadir al viaje</button>
+            <p class="mapa-proponer-estado" data-viaje-panel-estado role="status"></p>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <footer class="guia-foot">
+      <div class="foot-row">
+        <span>Un proyecto en movimiento, hecho en Canarias.</span>
+        <a href="../legal.html">Aviso legal y privacidad</a>
+        <a href="#viaje">Volver arriba</a>
+      </div>
+    </footer>
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5ad2137380a94476a011a8e192e41fa0"}'></script>
+  </body>
+</html>

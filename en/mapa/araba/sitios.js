@@ -1,0 +1,61 @@
+// Sitios del mapa de Álava. Lo usa ../mapa.js; ver docs/mapa.md.
+// Cada sitio: id (único y estable: los votos se guardan con él), cat (ver, naturaleza, playa, comer),
+// nombre, lugar (municipio o zona), lat, lon, texto (qué es), nota (consejo práctico; opcional),
+// datos (precio, reserva, horario; opcional), reconoce (distinciones oficiales: UNESCO, Michelin, Repsol…; opcional),
+// fuente (dónde se ha comprobado) y gratis (true = se verá aunque algún día el mapa sea de pago; ver docs/mapa.md).
+// Revisado el 17 de diciembre de 2026. Coordenadas de OpenStreetMap y Overture Maps.
+(window.MAPAS ??= {})['araba'] = {
+  nombre: 'Álava',
+  revisado: 'December 2026',
+  centro: [-2.7, 42.8],
+  zoom: 9,
+  limites: [[-3.3, 42.4], [-2.2, 43.25]],
+  avisos: [],
+  sitios: [
+    // ── Qué ver ──
+    { id: 'virgen-blanca', cat: 'ver', gratis: true, nombre: 'Virgen Blanca Square', lugar: 'Vitoria-Gasteiz', lat: 42.8466, lon: -2.6730,
+      texto: 'Vitoria’s main square, at the foot of the medieval old town.',
+      fuente: 'https://turismo.euskadi.eus/' },
+    { id: 'catedral-vitoria', cat: 'ver', nombre: 'Santa María Cathedral', lugar: 'Vitoria-Gasteiz', lat: 42.8505, lon: -2.6728,
+      texto: 'A Gothic cathedral visited “open for works”, with a painted portico.',
+      datos: 'Paid guided visit.',
+      fuente: 'https://turismo.euskadi.eus/' },
+    { id: 'artium', cat: 'ver', nombre: 'Artium', lugar: 'Vitoria-Gasteiz', lat: 42.8493, lon: -2.6681,
+      texto: 'A museum of Basque contemporary art.',
+      fuente: 'https://turismo.euskadi.eus/' },
+    { id: 'laguardia', cat: 'ver', gratis: true, nombre: 'Laguardia', lugar: 'Laguardia', lat: 42.5552, lon: -2.5856,
+      texto: 'A walled town in Rioja Alavesa with cellars under its streets and a painted portico.',
+      fuente: 'https://turismo.euskadi.eus/' },
+    { id: 'ysios', cat: 'ver', nombre: 'Ysios Winery', lugar: 'Laguardia', lat: 42.5688, lon: -2.5908,
+      texto: 'A Santiago Calatrava winery with a wave-shaped roof below the Sierra de Cantabria.',
+      fuente: 'https://turismo.euskadi.eus/' },
+    { id: 'riscal', cat: 'ver', nombre: 'Marqués de Riscal', lugar: 'Elciego', lat: 42.5165, lon: -2.6191,
+      texto: 'A Frank Gehry hotel with coloured ribbons over a historic winery.',
+      fuente: 'https://turismo.euskadi.eus/' },
+    // ── Naturaleza ──
+    { id: 'anana', cat: 'naturaleza', gratis: true, nombre: 'Añana Salt Valley', lugar: 'Salinas de Añana', lat: 42.8020, lon: -2.9868,
+      texto: 'Ancient inland salt pans on wooden terraces.',
+      datos: 'Paid visit.',
+      fuente: 'https://turismo.euskadi.eus/' },
+    { id: 'salburua', cat: 'naturaleza', nombre: 'Salburua Wetlands', lugar: 'Vitoria-Gasteiz', lat: 42.8597, lon: -2.6360,
+      texto: 'A wetland with deer and birds in Vitoria’s green belt.',
+      fuente: 'https://turismo.euskadi.eus/' },
+    { id: 'nervion', cat: 'naturaleza', nombre: 'Nervión waterfall', lugar: 'Amurrio', lat: 42.9397, lon: -2.9810,
+      texto: 'A waterfall with a drop of over 200 m that only flows after rain.',
+      fuente: 'https://turismo.euskadi.eus/' },
+    { id: 'gorbeia', cat: 'naturaleza', nombre: 'Gorbeia', lugar: 'Zuia', lat: 43.0340, lon: -2.7814,
+      texto: 'A mountain of beech woods crowned by a large iron cross.',
+      reconoce: ['Natural park'],
+      fuente: 'https://turismo.euskadi.eus/' },
+    // ── Comer ──
+    { id: 'arrea', cat: 'comer', nombre: 'ARREA!', lugar: 'Santa Cruz de Campezo', lat: 42.6693, lon: -2.3498,
+      texto: 'Regional cooking in Santa Cruz de Campezo.',
+      datos: 'Fine dining with a tasting menu: book well ahead.',
+      reconoce: ['1 Michelin star (2027 guide)'],
+      fuente: 'https://guide.michelin.com/es/es/pais-vasco/santa-cruz-de-campezo/restaurante/arrea' },
+    { id: 'kimua', cat: 'comer', nombre: 'Kimua', lugar: 'Vitoria-Gasteiz', lat: 42.8486, lon: -2.6756,
+      texto: 'Contemporary cooking at a good price in Vitoria-Gasteiz.',
+      reconoce: ['Michelin Bib Gourmand (2027 guide)'],
+      fuente: 'https://guide.michelin.com/es/es/pais-vasco/vitoria-gasteiz/restaurante/kimua' }
+  ]
+};
