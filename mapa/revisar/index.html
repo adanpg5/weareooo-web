@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#140c1c" />
+    <title>Revisar sitios propuestos del mapa · Out of office</title>
+    <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../maplibre/maplibre-gl.css" />
+    <link rel="stylesheet" href="../../styles.css?v=cafe6bd" />
+    <script src="../maplibre/maplibre-gl.js" defer></script>
+    <script src="../mapa.js?v=cafe6bd" defer></script>
+    <script src="revisar.js" defer></script>
+  </head>
+  <body class="guia">
+    <header class="guia-head">
+      <a class="guia-marca" href="../../" aria-label="weare.ooo, ir a la portada"><svg viewBox="2 106 442 66" aria-hidden="true"><defs><clipPath id="guia-franjas"><rect x="0" y="100" width="450" height="40.00" /><rect x="0" y="141.1" width="450" height="5.20" /><rect x="0" y="148.25" width="450" height="4.35" /><rect x="0" y="155.4" width="450" height="3.50" /><rect x="0" y="162.55" width="450" height="2.65" /><rect x="0" y="169.7" width="450" height="10.30" /></clipPath></defs><text x="6" y="168">weare</text><circle cx="258.7" cy="138" r="9" /><g class="guia-marca-o" clip-path="url(#guia-franjas)"><path fill-rule="evenodd" d="M275.9 138a29.5 29.5 0 1 0 59 0a29.5 29.5 0 1 0 -59 0zM286.9 138a18.5 18.5 0 1 0 37 0a18.5 18.5 0 1 0 -37 0zM328.3 138a29.5 29.5 0 1 0 59 0a29.5 29.5 0 1 0 -59 0zM339.3 138a18.5 18.5 0 1 0 37 0a18.5 18.5 0 1 0 -37 0zM380.7 138a29.5 29.5 0 1 0 59 0a29.5 29.5 0 1 0 -59 0zM391.7 138a18.5 18.5 0 1 0 37 0a18.5 18.5 0 1 0 -37 0z" /></g></svg></a>
+      <nav class="guia-nav" aria-label="Navegación principal">
+        <a href="../tenerife/">Mapas</a>
+      </nav>
+    </header>
+    <main class="guia-main revisar" id="guia">
+      <h1>Sitios propuestos <em>solo para Adan</em></h1>
+      <p class="guia-entrada">Aquí llegan los sitios que la gente propone en el mapa. No sale nada en la web hasta que lo apruebas. Puedes corregir el texto y arrastrar el punto en el mapa antes de aprobarlo. Si ya hay un sitio del mapa muy cerca, te avisa, por si es repetido.</p>
+      <form class="revisar-clave" data-clave>
+        <label>Clave del mapa <input type="password" name="clave" autocomplete="current-password" required minlength="16" /></label>
+        <button class="mapa-boton mapa-boton--principal" type="submit">Entrar</button>
+        <p data-clave-estado role="status"></p>
+      </form>
+      <div data-panel hidden>
+        <div class="mapa-filtros" role="group" aria-label="Qué propuestas ver">
+          <button type="button" data-estado="pendiente" aria-pressed="true">Pendientes</button>
+          <button type="button" data-estado="aprobada" aria-pressed="false">Aprobadas</button>
+          <button type="button" data-estado="rechazada" aria-pressed="false">Rechazadas</button>
+          <button type="button" data-salir aria-pressed="false">Salir</button>
+        </div>
+        <div class="revisar-buscar">
+          <label>Zona <select data-zona><option value="">Todas</option></select></label>
+          <label>Buscar <input type="search" data-buscar placeholder="Nombre, texto o firma" /></label>
+        </div>
+        <p data-resumen role="status"></p>
+        <ol class="revisar-lista" data-lista></ol>
+      </div>
+    </main>
+  </body>
+</html>

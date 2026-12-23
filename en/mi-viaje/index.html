@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#140c1c" />
+    <meta name="description" content="Save the places you want to see on the maps and we'll sort them into days by distance, with each day's route. No account, and a link to share." />
+    <title>My trip: your places sorted into days · Out of office</title>
+    <link rel="canonical" href="https://outofoffice.fly/en/mi-viaje/" />
+    <link rel="alternate" hreflang="es" href="https://outofoffice.fly/mi-viaje/" />
+    <link rel="alternate" hreflang="en" href="https://outofoffice.fly/en/mi-viaje/" />
+    <link rel="alternate" hreflang="x-default" href="https://outofoffice.fly/mi-viaje/" />
+    <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Out of office" />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:title" content="My trip: your places sorted into days" />
+    <meta property="og:url" content="https://outofoffice.fly/en/mi-viaje/" />
+    <meta property="og:description" content="Save the places you want to see on the maps and we'll sort them into days by distance, with each day's route. No account, and a link to share." />
+    <meta property="og:image" content="https://outofoffice.fly/compartir.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Out Of Office logo over a setting sun and the sea" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="My trip: your places sorted into days" />
+    <meta name="twitter:description" content="Save the places you want to see on the maps and we'll sort them into days by distance, with each day's route. No account, and a link to share." />
+    <meta name="twitter:image" content="https://outofoffice.fly/compartir.png" />
+    <meta name="twitter:image:alt" content="Out Of Office logo over a setting sun and the sea" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://outofoffice.fly/en/mi-viaje/#pagina",
+            "name": "My trip: your places sorted into days",
+            "description": "Save the places you want to see on the maps and we'll sort them into days by distance, with each day's route. No account, and a link to share.",
+            "inLanguage": "en",
+            "url": "https://outofoffice.fly/en/mi-viaje/",
+            "isPartOf": { "@id": "https://outofoffice.fly/en/#web" },
+            "breadcrumb": {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Spain", "item": "https://outofoffice.fly/en/" },
+                { "@type": "ListItem", "position": 2, "name": "Maps", "item": "https://outofoffice.fly/en/mapa/" },
+                { "@type": "ListItem", "position": 3, "name": "My trip", "item": "https://outofoffice.fly/en/mi-viaje/" }
+              ]
+            }
+          }
+        ]
+      }
+    </script>
+    <link rel="preload" href="../../fonts/big-shoulders-display.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../../fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../../mapa/maplibre/maplibre-gl.css" />
+    <link rel="stylesheet" href="../../styles.css?v=cafe6bd" />
+    <script src="../../mapa/maplibre/maplibre-gl.js" defer></script>
+    <script src="../mapa/mapa.js?v=cafe6bd" defer></script>
+    <script src="viaje.js?v=cafe6bd" defer></script>
+  </head>
+  <body class="guia mapa-pagina">
+    <a class="skip" href="#viaje">Skip to content</a>
+    <header class="guia-head">
+      <a class="guia-marca" href="../" aria-label="weare.ooo, go to the home page"><svg viewBox="2 106 442 66" aria-hidden="true"><defs><clipPath id="guia-franjas"><rect x="0" y="100" width="450" height="40.00" /><rect x="0" y="141.1" width="450" height="5.20" /><rect x="0" y="148.25" width="450" height="4.35" /><rect x="0" y="155.4" width="450" height="3.50" /><rect x="0" y="162.55" width="450" height="2.65" /><rect x="0" y="169.7" width="450" height="10.30" /></clipPath></defs><text x="6" y="168">weare</text><circle cx="258.7" cy="138" r="9" /><g class="guia-marca-o" clip-path="url(#guia-franjas)"><path fill-rule="evenodd" d="M275.9 138a29.5 29.5 0 1 0 59 0a29.5 29.5 0 1 0 -59 0zM286.9 138a18.5 18.5 0 1 0 37 0a18.5 18.5 0 1 0 -37 0zM328.3 138a29.5 29.5 0 1 0 59 0a29.5 29.5 0 1 0 -59 0zM339.3 138a18.5 18.5 0 1 0 37 0a18.5 18.5 0 1 0 -37 0zM380.7 138a29.5 29.5 0 1 0 59 0a29.5 29.5 0 1 0 -59 0zM391.7 138a18.5 18.5 0 1 0 37 0a18.5 18.5 0 1 0 -37 0z" /></g></svg></a>
+      <nav class="guia-nav" aria-label="Main navigation">
+        <a href="../#destinos">Destinations</a>
+        <a href="../itinerarios/">Itineraries</a>
+        <a href="../guias/">Guides</a>
+        <a href="../mapa/">Maps</a>
+        <a href="../#planea" aria-current="true">Plan</a>
+        <a class="nav-buscar" href="../buscar/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5" /><path d="M15 15l6 6" /></svg><span>Search</span></a>
+        <a class="nav-idioma" href="../../mi-viaje/" hreflang="es" lang="es" aria-label="ES, leer en español">ES</a>
+      </nav>
+    </header>
+
+    <main class="mapa viaje" id="viaje" data-viaje>
+      <div class="mapa-cabecera">
+        <h1>My trip <em>your places, sorted into days</em></h1>
+        <p class="mapa-entrada">The places you save on the maps, split into days and grouped by distance so you don't drive in circles. You can change the number of days, move places from one day to another and share the trip with a link. It's stored only in this browser, no account needed.</p>
+        <div class="viaje-compartido" data-viaje-compartido role="region" aria-label="Shared trip" hidden></div>
+        <form class="viaje-ajustes" data-viaje-ajustes hidden>
+          <label>Days <select name="dias" data-viaje-dias></select></label>
+          <label>Starting on <input type="date" name="inicio" data-viaje-inicio /></label>
+          <button type="button" class="mapa-boton" data-viaje-reordenar>Re-sort</button>
+          <button type="button" class="mapa-boton mapa-boton--principal" data-viaje-compartir>Share the trip</button>
+          <a class="mapa-boton" href="../presupuesto/" data-viaje-presupuesto>How much will it cost?</a>
+          <p class="viaje-estado" data-viaje-estado role="status"></p>
+        </form>
+      </div>
+
+      <div class="viaje-vacio" data-viaje-vacio hidden>
+        <h2>You haven't saved any places yet</h2>
+        <p>Open the map of the island or province you're going to, tap a place and press <b>♡ Save</b>. Come back here and you'll see it in your trip, sorted into days by distance.</p>
+        <p class="viaje-vacio-botones"><a class="mapa-boton mapa-boton--principal" href="../mapa/">Go to the maps</a> <button type="button" class="mapa-boton" data-viaje-anadir>+ Add your own place</button></p>
+        <p>Going somewhere that isn't on our maps, like your accommodation or a friend's house? Add it yourself and it will be included when we split the trip into days.</p>
+      </div>
+
+      <div class="mapa-cuerpo" data-viaje-cuerpo hidden>
+        <div class="mapa-lienzo" data-mapa-lienzo role="region" aria-label="Map with the places in your trip, numbered by day"></div>
+        <section class="mapa-lado" aria-labelledby="viaje-dias-titulo">
+          <div class="mapa-lado-cabeza">
+            <h2 id="viaje-dias-titulo">Day by day <span data-viaje-cuenta></span></h2>
+            <button type="button" class="mapa-boton mapa-boton--proponer" data-viaje-anadir>+ Add your own place</button>
+          </div>
+          <div class="viaje-dias" data-viaje-lista></div>
+          <p class="viaje-nota">Your own places (★) are only stored in this browser and in the links you share; we don't see them and they don't appear on the maps. If you think one should be there, suggest it from the map of its area.</p>
+          <p class="viaje-nota">Kilometres are straight-line distances between stops; by road it will be a bit more. For timings and traffic, open each day's route in Google Maps.</p>
+        </section>
+
+        <section class="mapa-proponer viaje-panel" data-viaje-panel aria-labelledby="viaje-panel-titulo" hidden>
+          <button type="button" class="mapa-cerrar" data-viaje-cerrar-panel aria-label="Close">×</button>
+          <h2 id="viaje-panel-titulo">Add your own place</h2>
+          <form novalidate>
+            <div class="viaje-buscar">
+              <label>Search <input name="buscar" type="search" maxlength="120" autocomplete="off" placeholder="A village, a beach, your hotel…" /></label>
+              <button type="button" class="mapa-boton" data-viaje-buscar>Search</button>
+            </div>
+            <ul class="viaje-resultados" data-viaje-resultados></ul>
+            <p class="mapa-proponer-ubicacion" data-viaje-ubicacion role="status">Search for the place or tap the map where it is.</p>
+            <input type="hidden" name="lat" />
+            <input type="hidden" name="lon" />
+            <label>Name <input name="nombre" required maxlength="80" autocomplete="off" /></label>
+            <label>A note (optional) <input name="nota" maxlength="200" autocomplete="off" placeholder="Accommodation, booking at 2 pm…" /></label>
+            <button type="submit" class="mapa-boton mapa-boton--principal">Add to the trip</button>
+            <p class="mapa-proponer-estado" data-viaje-panel-estado role="status"></p>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <footer class="guia-foot">
+      <nav class="pie-web" aria-label="The whole site">
+        <div>
+          <p>Destinations</p>
+          <ul>
+            <li><a href="../canarias/">Canaries</a></li>
+            <li><a href="../baleares/">Balearics</a></li>
+            <li><a href="../andalucia/">Andalusia</a></li>
+            <li><a href="../valenciana/">Valencia region</a></li>
+            <li><a href="../cataluna/">Catalonia</a></li>
+            <li><a href="../galicia/">Galicia</a></li>
+            <li><a href="../norte/">Northern Spain</a></li>
+            <li><a href="../madrid/">Madrid and Castilla-La Mancha</a></li>
+            <li><a href="../castilla-y-leon/">Castile and León</a></li>
+            <li><a href="../aragon/">Aragon</a></li>
+            <li><a href="../extremadura/">Extremadura</a></li>
+            <li><a href="../murcia/">Region of Murcia</a></li>
+            <li><a href="../ceuta-melilla/">Ceuta and Melilla</a></li>
+          </ul>
+        </div>
+        <div>
+          <p>Choosing</p>
+          <ul>
+            <li><a href="../donde-ir/">Where to go?</a></li>
+            <li><a href="../comparar/">Compare destinations</a></li>
+            <li><a href="../combinar-islas/">Combine islands</a></li>
+            <li><a href="../puentes/">Long weekends 2027</a></li>
+            <li><a href="../fiestas/">Festivals 2027</a></li>
+            <li><a href="../guias/">Travel guides</a></li>
+            <li><a href="../buscar/">Search the site</a></li>
+          </ul>
+        </div>
+        <div>
+          <p>Planning the trip</p>
+          <ul>
+            <li><a href="../itinerarios/">Itineraries</a></li>
+            <li><a href="../mapa/">Maps</a></li>
+            <li><a href="../mi-viaje/" aria-current="page">My trip</a></li>
+            <li><a href="../presupuesto/">Budget</a></li>
+            <li><a href="../alertas/">Price alerts</a></li>
+            <li><a href="../antes-de-ir/">Before you go</a></li>
+            <li><a href="../maleta/">Packing list</a></li>
+            <li><a href="../fuera-de-la-oficina/">Out-of-office message</a></li>
+            <li><a href="../sin-conexion/">Offline</a></li>
+          </ul>
+        </div>
+      </nav>
+      <div class="foot-row">
+        <span>A project on the move, made in the Canary Islands.</span>
+        <a href="../../legal.html">Legal notice and privacy</a>
+        <a href="#viaje">Back to top</a>
+      </div>
+    </footer>
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5ad2137380a94476a011a8e192e41fa0"}'></script>
+  </body>
+</html>
