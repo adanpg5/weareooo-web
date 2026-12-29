@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+# Las herramientas guardan lo elegido en la dirección (?zona=…&dias=…) para poder compartirlo. Son la misma página
+# mil veces: sin esto Google gastaba en ellas las visitas que les faltaban a mapas e itinerarios (ver docs/seo.md)
+Disallow: /*?*zona=
+Disallow: /*?*dias=
+Disallow: /*?*mes=
+Disallow: /*?*desde=
+Disallow: /*?*llego=
+Disallow: /*?*q=
+
+Sitemap: https://outofoffice.fly/sitemap.xml

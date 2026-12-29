@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#140c1c" />
+    <meta name="description" content="Calcula si te corresponden 250, 400 o 600 € por un vuelo retrasado, cancelado o con overbooking, y copia la reclamación para hacerla tú gratis." />
+    <title>Vuelo retrasado o cancelado: cuánto te deben · Out of office</title>
+    <link rel="canonical" href="https://outofoffice.fly/vuelo-retrasado/" />
+    <link rel="alternate" hreflang="es" href="https://outofoffice.fly/vuelo-retrasado/" />
+    <link rel="alternate" hreflang="en" href="https://outofoffice.fly/en/vuelo-retrasado/" />
+    <link rel="alternate" hreflang="x-default" href="https://outofoffice.fly/vuelo-retrasado/" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Out of office" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:title" content="Vuelo retrasado o cancelado: cuánto te deben" />
+    <meta property="og:url" content="https://outofoffice.fly/vuelo-retrasado/" />
+    <meta property="og:description" content="Calcula si te corresponden 250, 400 o 600 € por un vuelo retrasado, cancelado o con overbooking, y copia la reclamación para hacerla tú gratis." />
+    <meta property="og:image" content="https://outofoffice.fly/compartir.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Marca Out Of Office sobre un sol poniente y el mar" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Vuelo retrasado o cancelado: cuánto te deben" />
+    <meta name="twitter:description" content="Calcula si te corresponden 250, 400 o 600 € por un vuelo retrasado, cancelado o con overbooking, y copia la reclamación para hacerla tú gratis." />
+    <meta name="twitter:image" content="https://outofoffice.fly/compartir.png" />
+    <meta name="twitter:image:alt" content="Marca Out Of Office sobre un sol poniente y el mar" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://outofoffice.fly/vuelo-retrasado/#pagina",
+            "name": "Vuelo retrasado o cancelado: cuánto te deben",
+            "description": "Calcula si te corresponden 250, 400 o 600 € por un vuelo retrasado, cancelado o con overbooking, y copia la reclamación para hacerla tú gratis.",
+            "inLanguage": "es",
+            "url": "https://outofoffice.fly/vuelo-retrasado/",
+            "isPartOf": {
+              "@id": "https://outofoffice.fly/#web"
+            },
+            "breadcrumb": {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "España",
+                  "item": "https://outofoffice.fly/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Vuelo retrasado",
+                  "item": "https://outofoffice.fly/vuelo-retrasado/"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    </script>
+    <link rel="preload" href="../fonts/shrikhand.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../fonts/big-shoulders-display.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../styles.css?v=f43fde9" />
+    <script src="retraso.js?v=f43fde9" defer></script>
+  </head>
+  <body class="guia">
+    <a class="skip" href="#guia">Saltar al contenido</a>
+    <header class="guia-head">
+      <a class="guia-marca" href="../" aria-label="weare.ooo, ir a la portada"><svg viewBox="2 106 442 66" aria-hidden="true"><defs><clipPath id="guia-franjas"><rect x="0" y="100" width="450" height="40.00" /><rect x="0" y="141.1" width="450" height="5.20" /><rect x="0" y="148.25" width="450" height="4.35" /><rect x="0" y="155.4" width="450" height="3.50" /><rect x="0" y="162.55" width="450" height="2.65" /><rect x="0" y="169.7" width="450" height="10.30" /></clipPath></defs><text x="6" y="168">weare</text><circle cx="258.7" cy="138" r="9" /><g class="guia-marca-o" clip-path="url(#guia-franjas)"><path fill-rule="evenodd" d="M275.9 138a29.5 29.5 0 1 0 59 0a29.5 29.5 0 1 0 -59 0zM286.9 138a18.5 18.5 0 1 0 37 0a18.5 18.5 0 1 0 -37 0zM328.3 138a29.5 29.5 0 1 0 59 0a29.5 29.5 0 1 0 -59 0zM339.3 138a18.5 18.5 0 1 0 37 0a18.5 18.5 0 1 0 -37 0zM380.7 138a29.5 29.5 0 1 0 59 0a29.5 29.5 0 1 0 -59 0zM391.7 138a18.5 18.5 0 1 0 37 0a18.5 18.5 0 1 0 -37 0z" /></g></svg></a>
+      <nav class="guia-nav" aria-label="Navegación principal">
+        <a href="../#destinos">Destinos</a>
+        <a href="../guias/">Guías</a>
+        <a href="../mapa/">Mapas</a>
+        <a href="../planear/" aria-current="true">Planear</a>
+        <a class="nav-buscar" href="../buscar/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5" /><path d="M15 15l6 6" /></svg><span>Buscar</span></a>
+        <a class="nav-idioma" href="../en/vuelo-retrasado/" hreflang="en" lang="en" aria-label="EN, read in English">EN</a>
+      </nav>
+    </header>
+
+    <main class="guia-main donde-main retraso-main" id="guia">
+      <nav class="migas" aria-label="Estás en">
+        <ol><li><a href="../">España</a></li><li aria-current="page">Vuelo retrasado</li></ol>
+      </nav>
+      <h1>Vuelo retrasado o cancelado <em>cuánto te deben</em></h1>
+      <p class="guia-entrada">Entre 250 y 600 € por persona si llegaste tres horas tarde y la culpa fue de la aerolínea. Mira si te toca y copia la reclamación. Puedes hacerlo tú, sin pagar a nadie.</p>
+
+      <form class="donde-form puentes-form" id="retraso">
+        <div class="presu-campos">
+          <label class="ticket-origin">Salí de <select id="retraso-desde"><option value="MAD">Madrid</option></select></label>
+          <label class="ticket-origin">Iba a <select id="retraso-hasta"><option value="TFN">Tenerife Norte</option></select></label>
+          <label class="ticket-origin">Personas <input type="number" name="personas" min="1" max="9" value="1" inputmode="numeric"></label>
+        </div>
+        <p class="retraso-escala">¿Con escala en la misma reserva? Pon el primer aeropuerto y el último.</p>
+        <fieldset class="donde-grupo">
+          <legend>¿Qué pasó?</legend>
+          <div class="trip-type">
+            <label><input type="radio" name="que" value="retraso" checked> <span>Llegó tarde</span></label>
+            <label><input type="radio" name="que" value="cancelado"> <span>Lo cancelaron</span></label>
+            <label><input type="radio" name="que" value="overbooking"> <span>No me dejaron subir</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="donde-grupo" id="retraso-aerolinea" hidden>
+          <legend>¿La aerolínea es de la Unión Europea? <small>(por ejemplo, Iberia, Air Europa o Vueling)</small></legend>
+          <div class="trip-type">
+            <label><input type="radio" name="aerolinea" value="si" checked> <span>Sí</span></label>
+            <label><input type="radio" name="aerolinea" value="no"> <span>No</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="donde-grupo" id="retraso-aviso" hidden>
+          <legend>¿Cuándo te avisaron?</legend>
+          <div class="trip-type">
+            <label><input type="radio" name="aviso" value="0" checked> <span>Menos de 7 días antes</span></label>
+            <label><input type="radio" name="aviso" value="7"> <span>De 7 a 13 días antes</span></label>
+            <label><input type="radio" name="aviso" value="14"> <span>14 días o más antes</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="donde-grupo" id="retraso-otro" hidden>
+          <legend>¿Volaste en otro que te dieron ellos?</legend>
+          <div class="trip-type">
+            <label><input type="radio" name="otro" value="no" checked> <span>No</span></label>
+            <label><input type="radio" name="otro" value="si"> <span>Sí</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="donde-grupo" id="retraso-llegada">
+          <legend>¿Con cuánto retraso llegaste? <small>(cuenta desde la hora a la que tenías que llegar)</small></legend>
+          <div class="trip-type">
+            <label><input type="radio" name="llegada" value="0"> <span>Menos de 2 horas</span></label>
+            <label><input type="radio" name="llegada" value="2"> <span>De 2 a 3</span></label>
+            <label><input type="radio" name="llegada" value="3" checked> <span>De 3 a 4</span></label>
+            <label><input type="radio" name="llegada" value="4"> <span>4 o más</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="donde-grupo" id="retraso-causa">
+          <legend>¿Por qué fue?</legend>
+          <div class="trip-type">
+            <label><input type="radio" name="causa" value="nose" checked> <span>No lo sé</span></label>
+            <label><input type="radio" name="causa" value="suya"> <span>Avería, tripulación o su huelga</span></label>
+            <label><input type="radio" name="causa" value="ajena"> <span>Mal tiempo o controladores</span></label>
+          </div>
+        </fieldset>
+      </form>
+
+      <p class="puentes-finde" id="retraso-mismo" hidden>Elige dos aeropuertos distintos.</p>
+      <section class="retraso-resultado" id="retraso-resultado" aria-live="polite">
+        <h2 class="sr-only">Lo que te corresponde</h2>
+        <p class="retraso-ruta" id="retraso-ruta"></p>
+        <p class="retraso-titulo" id="retraso-titulo">Elige tu vuelo</p>
+        <p id="retraso-detalle"></p>
+        <ul id="retraso-notas"></ul>
+      </section>
+
+      <section id="retraso-carta" hidden>
+        <h2>Tu reclamación, lista para copiar</h2>
+        <p>Cambia lo que va entre corchetes y pégala en el formulario de la web de la aerolínea. Aquí no se guarda ni se envía nada.</p>
+        <label class="sr-only" for="retraso-texto">Texto de la reclamación</label>
+        <textarea class="retraso-texto" id="retraso-texto" rows="14" spellcheck="false"></textarea>
+        <p class="retraso-copiar"><button class="stamp-btn" type="button" id="retraso-copiar">Copiar el texto</button> <span id="retraso-copiado" role="status"></span></p>
+      </section>
+
+      <section>
+        <h2>Si estás ahora en el aeropuerto</h2>
+        <ul>
+          <li><strong>Pide comida y bebida</strong> a partir de dos horas de espera. En vuelos de más de 1.500 km son tres, y cuatro en los más largos. Te toca aunque la culpa sea del mal tiempo.</li>
+          <li><strong>Si no sales hasta mañana</strong>, la aerolínea paga el hotel y el traslado. Si no te lo da, guarda los recibos de lo que gastes.</li>
+          <li><strong>Con cinco horas de retraso</strong> puedes no volar y pedir el dinero del billete.</li>
+          <li><strong>Si lo cancelan</strong>, eliges tú: el dinero de vuelta u otro vuelo. Un bono, solo si lo quieres.</li>
+          <li><strong>Guarda</strong> la tarjeta de embarque y una foto del panel, y pide que te digan por escrito el motivo.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Cómo reclamar gratis</h2>
+        <ol>
+          <li><strong>A la aerolínea.</strong> Usa su formulario y guarda la respuesta o el justificante. Tienes cinco años.</li>
+          <li><strong>Espera un mes.</strong> Si no contesta o te dice que no, sigue.</li>
+          <li><strong>A la agencia estatal, AESA.</strong> Es gratis y lo que decide obliga a la aerolínea. Tienes un año desde que reclamaste. Se hace en <a href="https://sede.seguridadaerea.gob.es/sede-aesa/catalogo-de-procedimientos/reclamaciones-por-cancelaciones-retrasos-denegaciones-de-embarque-y-pmr" target="_blank" rel="noreferrer">su sede electrónica</a>.</li>
+        </ol>
+        <p>AESA lleva los vuelos que salen de España y los que llegan de fuera de la Unión Europea con una aerolínea europea. Su objetivo es responder en 90 días, pero avisa de que va con retraso.</p>
+      </section>
+
+      <section>
+        <h2>Si prefieres que lo haga otro</h2>
+        <p>Hay empresas que reclaman por ti y solo cobran si ganas. Se quedan con una buena parte: AirHelp, el 35 %, y otro 15 % si hay que ir a juicio. De 250 € te llegan unos 162 €, o 125 € con juicio. Compensa si la aerolínea ya te ha dicho que no y no quieres pelearlo. Si no lo has intentado, empieza tú.</p>
+      </section>
+
+      <section>
+        <h2>Cuánto es</h2>
+        <div class="guia-tabla">
+          <table>
+            <caption>Compensación por persona según la distancia en línea recta.</caption>
+            <thead><tr><th scope="col">Vuelo</th><th scope="col">Importe</th><th scope="col">Ejemplo</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Hasta 1.500 km</th><td>250 €</td><td>Madrid – Mallorca</td></tr>
+              <tr><th scope="row">Más de 1.500 km, dentro de la UE</th><td>400 €</td><td>Madrid – Tenerife</td></tr>
+              <tr><th scope="row">De 1.500 a 3.500 km, fuera de la UE</th><td>400 €</td><td>Madrid – Estambul</td></tr>
+              <tr><th scope="row">Más de 3.500 km, fuera de la UE</th><td>600 €</td><td>Madrid – Nueva York</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="guia-fuentes">
+        <h2>Fuentes</h2>
+        <ol>
+          <li><a href="https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32004R0261" target="_blank" rel="noreferrer">Reglamento (CE) 261/2004</a>: la norma europea, con los importes y los plazos.</li>
+          <li><a href="https://www.seguridadaerea.gob.es/es/preguntas-frecuentes-derechos-pasajeros" target="_blank" rel="noreferrer">AESA, preguntas frecuentes</a>: derechos de los pasajeros y cómo reclamar.</li>
+          <li><a href="https://eur-lex.europa.eu/eli/reg/2026/2202" target="_blank" rel="noreferrer">Reglamento (UE) 2026/2202</a>: la reforma, para vuelos desde el 23 de octubre de 2027. Mantiene los importes y las tres horas, pero acorta el plazo.</li>
+          <li><a href="https://www.airhelp.com/en-int/price-list/" target="_blank" rel="noreferrer">AirHelp, lista de precios</a>.</li>
+        </ol>
+        <p>Es una orientación, no asesoramiento legal. Leído en diciembre de 2026.</p>
+      </section>
+    </main>
+
+    <footer class="guia-foot">
+      <nav class="pie-web" aria-label="Toda la web">
+        <details open>
+          <summary>Destinos</summary>
+          <ul>
+            <li><a href="../canarias/">Canarias</a></li>
+            <li><a href="../baleares/">Baleares</a></li>
+            <li><a href="../andalucia/">Andalucía</a></li>
+            <li><a href="../valenciana/">Comunitat Valenciana</a></li>
+            <li><a href="../cataluna/">Cataluña</a></li>
+            <li><a href="../galicia/">Galicia</a></li>
+            <li><a href="../norte/">Norte de España</a></li>
+            <li><a href="../madrid/">Madrid y Castilla-La Mancha</a></li>
+            <li><a href="../castilla-y-leon/">Castilla y León</a></li>
+            <li><a href="../aragon/">Aragón</a></li>
+            <li><a href="../extremadura/">Extremadura</a></li>
+            <li><a href="../murcia/">Región de Murcia</a></li>
+            <li><a href="../ceuta-melilla/">Ceuta y Melilla</a></li>
+          </ul>
+        </details>
+        <details open>
+          <summary>Para elegir</summary>
+          <ul>
+            <li><a href="../donde-ir/">¿Dónde voy?</a></li>
+            <li><a href="../comparar/">Comparar destinos</a></li>
+            <li><a href="../combinar-islas/">Combinar islas</a></li>
+            <li><a href="../puentes/">Puentes 2027</a></li>
+            <li><a href="../fiestas/">Fiestas 2027</a></li>
+            <li><a href="../guias/">Guías de viaje</a></li>
+            <li><a href="../buscar/">Buscar en la web</a></li>
+          </ul>
+        </details>
+        <details open>
+          <summary>Para preparar el viaje</summary>
+          <ul>
+            <li><a href="../itinerarios/">Itinerarios</a></li>
+            <li><a href="../mapa/">Mapas</a></li>
+            <li><a href="../mi-viaje/">Mi viaje</a></li>
+            <li><a href="../presupuesto/">Presupuesto</a></li>
+            <li><a href="../alertas/">Alertas de precio</a></li>
+            <li><a href="../antes-de-ir/">Antes de ir</a></li>
+            <li><a href="../maleta/">Lista de maleta</a></li>
+            <li><a href="../fuera-de-la-oficina/">Mensaje de ausencia</a></li>
+            <li><a href="../sin-conexion/">Sin conexión</a></li>
+            <li><a href="../vuelo-retrasado/" aria-current="page">Vuelo retrasado</a></li>
+          </ul>
+        </details>
+      </nav>
+      <script>(() => { const q = matchMedia('(max-width:900px)'); const f = () => document.querySelectorAll('.pie-web>details').forEach((d) => { d.open = !q.matches; d.firstElementChild.tabIndex = q.matches ? 0 : -1; }); f(); q.addEventListener('change', f); })();</script>
+      <div class="foot-row">
+        <span>Un proyecto en movimiento, hecho en Canarias.</span>
+        <a href="../legal.html">Aviso legal y privacidad</a>
+        <a href="../negocios/">¿Tienes un negocio?</a>
+        <a href="#guia">Volver arriba</a>
+      </div>
+    </footer>
+
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5ad2137380a94476a011a8e192e41fa0"}'></script>
+  </body>
+</html>

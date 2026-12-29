@@ -1,0 +1,14 @@
+{
+  "name": "Out of office: alertas de precio",
+  "short_name": "Out of office",
+  "lang": "es",
+  "start_url": "/alertas/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fff6e3",
+  "theme_color": "#140c1c",
+  "icons": [
+    { "src": "/icono-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
